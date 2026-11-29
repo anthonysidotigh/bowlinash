@@ -4399,7 +4399,7 @@
    "avgNgv": 7.83
   },
   {
-   "rank": 793,
+   "rank": 791,
    "playerId": 605879,
    "name": "Rail",
    "team": "BOWLIN ASHHH",
@@ -4435,7 +4435,7 @@
    "avgNgv": 6
   },
   {
-   "rank": 875,
+   "rank": 872,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
@@ -4471,7 +4471,7 @@
    "avgNgv": 4.4
   },
   {
-   "rank": 998,
+   "rank": 997,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4507,7 +4507,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 999,
+   "rank": 998,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4543,7 +4543,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 1229,
+   "rank": 1226,
    "playerId": 566719,
    "name": "Alex Desaram",
    "team": "BOWLIN ASHHH",
@@ -4579,7 +4579,7 @@
    "avgNgv": 0.5
   },
   {
-   "rank": 1393,
+   "rank": 1390,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
@@ -4615,7 +4615,7 @@
    "avgNgv": -1.25
   },
   {
-   "rank": 1634,
+   "rank": 1629,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4651,7 +4651,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1792,
+   "rank": 1789,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -4687,7 +4687,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 2389,
+   "rank": 2386,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -4723,7 +4723,7 @@
    "avgNgv": -18.8
   },
   {
-   "rank": 2593,
+   "rank": 2590,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4759,7 +4759,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2613,
+   "rank": 2610,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4795,7 +4795,7 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2641,
+ "gradeCount": 2638,
  "gradeInfo": "Showing grade data from 2/06/2026 to 29/11/2026.",
  "games": [
   {
@@ -5054,5 +5054,5 @@
   "ladder": "https://results.sportskeepglobal.com/vic--box-hill-indoor-sports-centre/stadium-ladder.php?sp=41&g=4111&s=7912&embedded=",
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
- "updatedAt": "2026-11-29T05:38:35+00:00"
+ "updatedAt": "2026-11-29T06:30:40+00:00"
 }
