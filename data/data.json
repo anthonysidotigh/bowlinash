@@ -4082,42 +4082,6 @@
   },
   {
    "rank": 95,
-   "playerId": 576163,
-   "name": "Andrew Van Dort",
-   "team": "MIDDLE STUMP",
-   "games": 1,
-   "scoring": {
-    "0": 1,
-    "1": 2,
-    "2": 4,
-    "3": 4,
-    "4": 0,
-    "5": 0,
-    "7": 0,
-    "Sun": 0,
-    "Other": 0,
-    "Total": 24
-   },
-   "dismissals": {
-    "B": 0,
-    "C": 0,
-    "RO": 0,
-    "S": 0,
-    "L": 0,
-    "M": 0,
-    "Other": 0,
-    "Total": 0
-   },
-   "runsScored": 24,
-   "outs": 0,
-   "netRuns": 24,
-   "runsAgainst": 0,
-   "wickets": 0,
-   "ngv": 24,
-   "avgNgv": 24
-  },
-  {
-   "rank": 96,
    "playerId": 582197,
    "name": "Rohit S",
    "team": "POWERHOUSE",
@@ -4153,7 +4117,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 97,
+   "rank": 96,
    "playerId": 586409,
    "name": "Ashan",
    "team": "SMASHING SIXERS",
@@ -4189,7 +4153,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 98,
+   "rank": 97,
    "playerId": 586736,
    "name": "Noman Nanji",
    "team": "SS AUTOMOTIVE - MIPL",
@@ -4225,7 +4189,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 99,
+   "rank": 98,
    "playerId": 592260,
    "name": "Prashant Takkar",
    "team": "FIVE AND A HALF MEN",
@@ -4261,7 +4225,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 100,
+   "rank": 99,
    "playerId": 595405,
    "name": "Salman",
    "team": "VISION BUILDERS",
@@ -4297,7 +4261,43 @@
    "avgNgv": 24
   },
   {
-   "rank": 436,
+   "rank": 100,
+   "playerId": 596759,
+   "name": "Abhinav Raya",
+   "team": "CRICKET SINGLES",
+   "games": 2,
+   "scoring": {
+    "0": 0,
+    "1": 5,
+    "2": 2,
+    "3": 3,
+    "4": 3,
+    "5": 2,
+    "7": 2,
+    "Sun": 6,
+    "Other": 0,
+    "Total": 66
+   },
+   "dismissals": {
+    "B": 0,
+    "C": 0,
+    "RO": 0,
+    "S": 0,
+    "L": 0,
+    "M": 0,
+    "Other": 0,
+    "Total": 0
+   },
+   "runsScored": 66,
+   "outs": 0,
+   "netRuns": 66,
+   "runsAgainst": 18,
+   "wickets": 3,
+   "ngv": 48,
+   "avgNgv": 24
+  },
+  {
+   "rank": 431,
    "playerId": 566060,
    "name": "Anthony Sidoti",
    "team": "BOWLIN ASHHH",
@@ -4333,7 +4333,7 @@
    "avgNgv": 11
   },
   {
-   "rank": 488,
+   "rank": 480,
    "playerId": 566717,
    "name": "James Roche",
    "team": "BOWLIN ASHHH",
@@ -4369,7 +4369,7 @@
    "avgNgv": 10
   },
   {
-   "rank": 638,
+   "rank": 631,
    "playerId": 566718,
    "name": "Liam Roche",
    "team": "BOWLIN ASHHH",
@@ -4405,7 +4405,7 @@
    "avgNgv": 7.83
   },
   {
-   "rank": 761,
+   "rank": 752,
    "playerId": 605879,
    "name": "Rail",
    "team": "BOWLIN ASHHH",
@@ -4441,7 +4441,7 @@
    "avgNgv": 6
   },
   {
-   "rank": 852,
+   "rank": 844,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
@@ -4477,7 +4477,7 @@
    "avgNgv": 4.4
   },
   {
-   "rank": 966,
+   "rank": 957,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4513,7 +4513,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 967,
+   "rank": 958,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4549,7 +4549,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 1182,
+   "rank": 1173,
    "playerId": 566719,
    "name": "Alex Desaram",
    "team": "BOWLIN ASHHH",
@@ -4585,7 +4585,7 @@
    "avgNgv": 0.5
   },
   {
-   "rank": 1344,
+   "rank": 1334,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
@@ -4621,7 +4621,7 @@
    "avgNgv": -1.25
   },
   {
-   "rank": 1584,
+   "rank": 1575,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4657,7 +4657,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1738,
+   "rank": 1726,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -4693,7 +4693,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 2326,
+   "rank": 2310,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -4729,7 +4729,7 @@
    "avgNgv": -18.8
   },
   {
-   "rank": 2530,
+   "rank": 2511,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4765,7 +4765,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2550,
+   "rank": 2531,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4801,7 +4801,7 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2577,
+ "gradeCount": 2558,
  "gradeInfo": "Showing grade data from 4/06/2026 to 1/12/2026.",
  "games": [
   {
@@ -5060,8 +5060,5 @@
   "ladder": "https://results.sportskeepglobal.com/vic--box-hill-indoor-sports-centre/stadium-ladder.php?sp=41&g=4111&s=7912&embedded=",
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
- "errors": {
-  "stats": "Locator.is_checked: Timeout 45000ms exceeded."
- },
- "updatedAt": "2026-12-01T10:33:19+00:00"
+ "updatedAt": "2026-12-01T11:36:41+00:00"
 }
