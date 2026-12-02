@@ -3,6 +3,23 @@
  "ladder": [
   {
    "pos": 1,
+   "team": "Hit Squad",
+   "teamId": 13656,
+   "p": 5,
+   "w": 4,
+   "l": 1,
+   "d": 0,
+   "b": 0,
+   "ff": 0,
+   "fa": 0,
+   "for": 580,
+   "against": 454,
+   "pct": 127.75,
+   "bonus": 11,
+   "pts": 27
+  },
+  {
+   "pos": 2,
    "team": "Why Did You Redeem It",
    "teamId": 13840,
    "p": 4,
@@ -17,23 +34,6 @@
    "pct": 149.87,
    "bonus": 9,
    "pts": 21
-  },
-  {
-   "pos": 2,
-   "team": "Hit Squad",
-   "teamId": 13656,
-   "p": 4,
-   "w": 3,
-   "l": 1,
-   "d": 0,
-   "b": 0,
-   "ff": 0,
-   "fa": 0,
-   "for": 438,
-   "against": 360,
-   "pct": 121.67,
-   "bonus": 8,
-   "pts": 20
   },
   {
    "pos": 3,
@@ -54,54 +54,54 @@
   },
   {
    "pos": 4,
-   "team": "Rome Vi",
-   "teamId": 11992,
-   "p": 4,
-   "w": 2,
-   "l": 2,
-   "d": 0,
-   "b": 0,
-   "ff": 0,
-   "fa": 0,
-   "for": 348,
-   "against": 412,
-   "pct": 84.47,
-   "bonus": 3,
-   "pts": 11
-  },
-  {
-   "pos": 5,
    "team": "Snail Mail",
    "teamId": 13524,
-   "p": 4,
-   "w": 1,
+   "p": 5,
+   "w": 2,
    "l": 3,
    "d": 0,
    "b": 0,
    "ff": 0,
    "fa": 0,
-   "for": 395,
-   "against": 452,
-   "pct": 87.39,
-   "bonus": 5,
-   "pts": 9
+   "for": 482,
+   "against": 518,
+   "pct": 93.05,
+   "bonus": 7,
+   "pts": 15
+  },
+  {
+   "pos": 5,
+   "team": "Rome Vi",
+   "teamId": 11992,
+   "p": 5,
+   "w": 2,
+   "l": 3,
+   "d": 0,
+   "b": 0,
+   "ff": 0,
+   "fa": 0,
+   "for": 414,
+   "against": 499,
+   "pct": 82.97,
+   "bonus": 4,
+   "pts": 12
   },
   {
    "pos": 6,
    "team": "Gully Boyz",
    "teamId": 12926,
-   "p": 2,
-   "w": 0,
+   "p": 3,
+   "w": 1,
    "l": 2,
    "d": 0,
    "b": 0,
    "ff": 0,
    "fa": 0,
-   "for": 132,
-   "against": 252,
-   "pct": 52.38,
-   "bonus": 0,
-   "pts": 0
+   "for": 218,
+   "against": 292,
+   "pct": 74.66,
+   "bonus": 2,
+   "pts": 6
   }
  ],
  "fixture": [
@@ -142,8 +142,8 @@
    "opponent": "Bloody Mupps",
    "day": "Tuesday",
    "date": "05 Jan 27",
-   "time": "9:15pm",
-   "court": "Court3"
+   "time": "7:15pm",
+   "court": "Court2"
   },
   {
    "round": 10,
@@ -185,6 +185,14 @@
    "date": "26 Nov 26",
    "result": "Lose",
    "score": "94-144",
+   "points": 0
+  },
+  {
+   "round": 5,
+   "opponent": "Hit Squad",
+   "date": "02 Dec 26",
+   "result": "Lose",
+   "score": "94-142",
    "points": 0
   }
  ],
@@ -5132,5 +5140,5 @@
   "ladder": "https://results.sportskeepglobal.com/vic--box-hill-indoor-sports-centre/stadium-ladder.php?sp=41&g=4111&s=7912&embedded=",
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
- "updatedAt": "2026-12-02T12:04:29+00:00"
+ "updatedAt": "2026-12-02T12:41:19+00:00"
 }
