@@ -106,14 +106,6 @@
  ],
  "fixture": [
   {
-   "round": 5,
-   "opponent": "Hit Squad",
-   "day": "Wednesday",
-   "date": "02 Dec 26",
-   "time": "8:15pm",
-   "court": "Court2"
-  },
-  {
    "round": 6,
    "opponent": "Glenferrie Meats",
    "day": "Wednesday",
@@ -738,7 +730,7 @@
    "avgNgv": -38
   }
  ],
- "teamInfo": "Showing team data from 5/06/2026 to 2/12/2026.",
+ "teamInfo": "Showing team data from 6/06/2026 to 3/12/2026.",
  "gradeTop": [
   {
    "rank": 1,
@@ -4882,7 +4874,7 @@
   }
  ],
  "gradeCount": 2558,
- "gradeInfo": "Showing grade data from 5/06/2026 to 2/12/2026.",
+ "gradeInfo": "Showing grade data from 6/06/2026 to 3/12/2026.",
  "games": [
   {
    "key": "2026-12-02_0817_hit-squad",
@@ -5140,5 +5132,5 @@
   "ladder": "https://results.sportskeepglobal.com/vic--box-hill-indoor-sports-centre/stadium-ladder.php?sp=41&g=4111&s=7912&embedded=",
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
- "updatedAt": "2026-12-02T12:41:19+00:00"
+ "updatedAt": "2026-12-02T14:09:40+00:00"
 }
