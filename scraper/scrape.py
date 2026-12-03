@@ -165,33 +165,41 @@ def scrape_sportskeep(page):
 
 # ---------------------------------------------------------------- Datascore stats
 
+ONE_GAME_BOX_JS = """
+() => {
+  const l = [...document.querySelectorAll('label.mud-checkbox')].find(x => /only played one game/i.test(x.innerText));
+  return l ? l.querySelector('input').checked : null;
+}
+"""
+
+
 def show_one_game_players(page):
     """The rankings page hides anyone who has played only one game by default
     (the "Don't show players who have only played one game" box starts ticked).
-    Untick it so everyone is included, then wait for the table to re-render."""
-    cb = page.locator("label.mud-checkbox", has_text="only played one game")
-    if not cb.count():
-        return
-    box = cb.locator("input[type=checkbox]")
+    Untick it so everyone is included, then wait for the table to re-render.
+    The whole-grade table has ~2,500 players and can take a while to redraw, so this
+    reads and clicks the box with plain page scripts and waits generously."""
     for _ in range(3):
-        if not box.is_checked():
+        checked = page.evaluate(ONE_GAME_BOX_JS)
+        if checked is None or checked is False:
             return
         before = page.evaluate("document.querySelectorAll('table tr').length")
-        cb.click()
+        page.evaluate("""() => [...document.querySelectorAll('label.mud-checkbox')]
+            .find(x => /only played one game/i.test(x.innerText)).querySelector('input').click()""")
         try:
             page.wait_for_function(
-                f"document.querySelectorAll('table tr').length !== {before}", timeout=20000)
+                f"document.querySelectorAll('table tr').length !== {before}", timeout=120000)
         except Exception:
             pass  # row count may not change if nobody was hidden
-        page.wait_for_timeout(1500)
-    if box.is_checked():
+        page.wait_for_timeout(2000)
+    if page.evaluate(ONE_GAME_BOX_JS):
         raise RuntimeError("could not untick 'only played one game' filter")
 
 
 def ds_rankings(page, filter_type):
     c = CFG["datascore"]
     page.goto(f"{c['base']}/IndoorCricket/PlayerRankings/{c['teamId']}?filterType={filter_type}")
-    page.wait_for_function("document.querySelectorAll('table tr').length > 2", timeout=60000)
+    page.wait_for_function("document.querySelectorAll('table tr').length > 2", timeout=120000)
     page.wait_for_timeout(1500)  # let Blazor finish rendering rows
     show_one_game_players(page)
     t = page.evaluate(DS_TABLE_JS)
@@ -220,13 +228,18 @@ def ds_rankings(page, filter_type):
     return players, t["info"]
 
 
-def scrape_datascore_stats(page):
+def scrape_team_stats(page):
     team, info = ds_rankings(page, "FT_Team")
+    return {"teamPlayers": team, "teamInfo": info}
+
+
+def scrape_grade_stats(page):
+    """Separate step from the team stats: the grade table is big and slow, and if it fails
+    the team's own stats should still refresh."""
     grade, grade_info = ds_rankings(page, "FT_Grade")
     our = CFG["teamName"].upper()
     top_n = CFG["datascore"]["gradeTopN"]
     return {
-        "teamPlayers": team, "teamInfo": info,
         "gradeTop": [p for i, p in enumerate(grade) if i < top_n or p["team"].upper() == our],
         "gradeCount": len(grade), "gradeInfo": grade_info,
     }
@@ -417,7 +430,8 @@ def main():
 
         steps = [
             ("sportskeep", lambda: new.update(scrape_sportskeep(page))),
-            ("stats", lambda: new.update(scrape_datascore_stats(page))),
+            ("stats", lambda: new.update(scrape_team_stats(page))),
+            ("grade", lambda: new.update(scrape_grade_stats(page))),
             ("reports", lambda: new.update(games=scrape_reports(page, old.get("games", [])))),
             ("previews", lambda: new.update(games=make_thumbnails(new.get("games", [])))),
         ]

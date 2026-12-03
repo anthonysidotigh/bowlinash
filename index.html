@@ -291,7 +291,7 @@ function render() {
   $('comp').textContent = (d.competition || 'Indoor cricket') + ' · Box Hill';
   $('ladderComp').textContent = d.competition || '';
   $('updated').textContent = d.updatedAt ? 'Data last changed ' + ago(d.updatedAt) + ' · checks every ~5 min' : '';
-  const errNames = {sportskeep: 'ladder & results', stats: 'player stats', reports: 'game reports'};
+  const errNames = {sportskeep: 'ladder & results', stats: 'player stats', grade: 'grade leaders', reports: 'game reports', previews: 'report previews'};
   $('errors').innerHTML = d.errors ? `<div class="err" title="${esc(Object.entries(d.errors).map(([k, v]) => k + ': ' + v).join('\n'))}">
     Couldn't refresh ${Object.keys(d.errors).map(k => esc(errNames[k] || k)).join(', ')} on the last check. Showing the latest saved copy.</div>` : '';
 
