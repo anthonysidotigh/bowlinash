@@ -3,6 +3,23 @@
  "ladder": [
   {
    "pos": 1,
+   "team": "Why Did You Redeem It",
+   "teamId": 13840,
+   "p": 5,
+   "w": 4,
+   "l": 1,
+   "d": 0,
+   "b": 0,
+   "ff": 0,
+   "fa": 0,
+   "for": 677,
+   "against": 478,
+   "pct": 141.63,
+   "bonus": 11,
+   "pts": 27
+  },
+  {
+   "pos": 2,
    "team": "Hit Squad",
    "teamId": 13656,
    "p": 5,
@@ -17,23 +34,6 @@
    "pct": 127.75,
    "bonus": 11,
    "pts": 27
-  },
-  {
-   "pos": 2,
-   "team": "Why Did You Redeem It",
-   "teamId": 13840,
-   "p": 4,
-   "w": 3,
-   "l": 1,
-   "d": 0,
-   "b": 0,
-   "ff": 0,
-   "fa": 0,
-   "for": 580,
-   "against": 387,
-   "pct": 149.87,
-   "bonus": 9,
-   "pts": 21
   },
   {
    "pos": 3,
@@ -5132,5 +5132,8 @@
   "ladder": "https://results.sportskeepglobal.com/vic--box-hill-indoor-sports-centre/stadium-ladder.php?sp=41&g=4111&s=7912&embedded=",
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
- "updatedAt": "2026-12-03T10:38:03+00:00"
+ "errors": {
+  "stats": "Locator.is_checked: Timeout 45000ms exceeded."
+ },
+ "updatedAt": "2026-12-03T12:05:07+00:00"
 }
