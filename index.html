@@ -81,7 +81,8 @@
   .pc-avg{text-align:right;flex:none}
   .pc-avg b{display:block;font:italic 900 30px/1 var(--cond)}
   .pc-avg span{font:italic 700 11px/1 var(--cond);text-transform:uppercase;color:var(--muted);letter-spacing:.05em}
-  .pc-stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:12px;text-align:center}
+  .pc-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:12px;text-align:center}
+  .pc-stats .avg{background:rgba(236,106,12,.14)}
   .pc-stats div{background:var(--panel2);padding:7px 2px;border-radius:4px}
   .pc-stats b{display:block;font:italic 800 18px/1 var(--cond)}
   .pc-stats span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
@@ -257,6 +258,8 @@ const sign = n => typeof n === 'number' ? (n < 0 ? 'neg' : n > 0 ? 'pos' : '') :
 // Players on our team listed without both a first and last name (e.g. "Rair", "Harrison")
 // are fill-ins: they're left out of Our Players and our highlighted grade rows.
 const isFillIn = name => String(name || '').trim().split(/\s+/).filter(w => /[a-z]/i.test(w)).length < 2;
+// Per-game average, 1 decimal place.
+const perGame = (v, g) => typeof v === 'number' && g > 0 ? (Math.round(v / g * 10) / 10).toFixed(1) : '–';
 const same = (a, b) => String(a).trim().toUpperCase() === String(b).trim().toUpperCase();
 const ord = n => n + (['th','st','nd','rd'][(n % 100 - 20) % 10] || ['th','st','nd','rd'][n % 100] || 'th');
 
@@ -339,11 +342,11 @@ function render() {
   const gradeRank = p => (d.gradeTop || []).find(g => p.playerId && g.playerId ? g.playerId === p.playerId : same(g.name, p.name) && same(g.team, p.team))?.rank;
   const players = (d.teamPlayers || []).filter(p => !isFillIn(p.name)).sort((a, b) => (b.avgNgv ?? -1e9) - (a.avgNgv ?? -1e9));
   $('playersTbl').innerHTML = players.length ? `<table class="tbl"><thead><tr>
-    <th class="l">Player</th><th>Gms</th><th>Net runs</th><th class="hide-sm">Outs</th><th>Wkts</th>
-    <th class="hide-sm">Runs agst</th><th class="hide-sm">NGV</th><th>Avg NGV</th><th>Grade rank</th></tr></thead><tbody>
+    <th class="l">Player</th><th>Gms</th><th>Net runs</th><th title="Average net runs per game">Runs / gm</th><th class="hide-sm">Outs</th><th>Wkts</th>
+    <th class="hide-sm">Runs agst</th><th title="Average runs conceded per game">Agst / gm</th><th class="hide-sm">NGV</th><th>Avg NGV</th><th>Grade rank</th></tr></thead><tbody>
     ${players.map(p => { const gr = gradeRank(p); return `<tr>
-      <td class="l strong">${esc(p.name)}</td><td>${p.games}</td><td>${p.netRuns}</td><td class="hide-sm">${p.outs ?? ''}</td>
-      <td>${p.wickets}</td><td class="hide-sm">${p.runsAgainst}</td><td class="hide-sm ${sign(p.ngv)}">${p.ngv}</td>
+      <td class="l strong">${esc(p.name)}</td><td>${p.games}</td><td>${p.netRuns}</td><td class="strong">${perGame(p.netRuns, p.games)}</td><td class="hide-sm">${p.outs ?? ''}</td>
+      <td>${p.wickets}</td><td class="hide-sm">${p.runsAgainst}</td><td class="strong">${perGame(p.runsAgainst, p.games)}</td><td class="hide-sm ${sign(p.ngv)}">${p.ngv}</td>
       <td class="strong ${sign(p.avgNgv)}">${fmt(p.avgNgv)}</td>
       <td class="num">${gr ? gr + (d.gradeCount ? `<span style="color:var(--muted)">/${d.gradeCount}</span>` : '') : '–'}</td></tr>`; }).join('')}
     </tbody></table>` : '<div class="empty">No player stats yet.</div>';
@@ -357,8 +360,9 @@ function render() {
         <div class="pc-avg"><b class="${sign(p.avgNgv)}">${fmt(p.avgNgv)}</b><span>Avg NGV</span></div></div>
       <div class="pc-stats">
         <div><b>${p.games}</b><span>Games</span></div><div><b>${p.netRuns}</b><span>Net runs</span></div>
-        <div><b>${p.wickets}</b><span>Wkts</span></div><div><b>${p.runsAgainst}</b><span>Agst</span></div>
-        <div><b class="${sign(p.ngv)}">${p.ngv}</b><span>NGV</span></div></div>
+        <div class="avg"><b>${perGame(p.netRuns, p.games)}</b><span>Runs / game</span></div><div><b>${p.wickets}</b><span>Wkts</span></div>
+        <div><b>${p.outs ?? '–'}</b><span>Outs</span></div><div><b>${p.runsAgainst}</b><span>Runs agst</span></div>
+        <div class="avg"><b>${perGame(p.runsAgainst, p.games)}</b><span>Agst / game</span></div><div><b class="${sign(p.ngv)}">${p.ngv}</b><span>NGV</span></div></div>
       ${p.scoring ? `<details><summary>Batting &amp; dismissals</summary>
         <div class="chips-l">Scoring shots</div><div class="chips">${['0','1','2','3','4','5','7','Sun','Other','Total'].map(k => chip(scoreLbl[k] || k + 's', p.scoring[k], k === 'Total')).join('')}</div>
         <div class="chips-l">How they got out</div><div class="chips">${['B','C','RO','S','L','M','Other','Total'].map(k => chip(outLbl[k], p.dismissals?.[k], k === 'Total')).join('')}</div>

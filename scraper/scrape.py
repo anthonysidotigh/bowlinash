@@ -86,21 +86,26 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-def sk_url(page, **extra):
+def sk_url(page, g=None, team=False):
     c = CFG["sportskeep"]
-    q = f"sp={c['sp']}&g={c['g']}&s={c['s']}"
-    if extra.get("team"):
+    q = f"sp={c['sp']}&g={g or c['g']}&s={c['s']}"
+    if team:
         q += f"&t={c['t']}"
     return f"{c['base']}{page}?{q}&embedded="
 
 
+# Grade ids from the "Select your grade" links on any SportsKeep ladder page.
+SK_GRADES_JS = """
+() => [...new Set([...document.querySelectorAll('a[href*="stadium-ladder.php"]')]
+  .map(a => (a.getAttribute('href').match(/[?&]g=(\\d+)/) || [])[1]).filter(Boolean))].map(Number)
+"""
+
+
 # ---------------------------------------------------------------- SportsKeep
 
-def scrape_sportskeep(page):
-    out = {}
-
-    page.goto(sk_url("stadium-ladder.php"), wait_until="domcontentloaded")
-    t = page.evaluate(SK_TABLE_JS)
+def read_ladder(page, g):
+    page.goto(sk_url("stadium-ladder.php", g), wait_until="domcontentloaded")
+    t = page.evaluate(SK_TABLE_JS) or {"rows": [], "headings": []}
     ladder = []
     for r in t["rows"][1:]:
         if len(r) < 14:
@@ -113,10 +118,34 @@ def scrape_sportskeep(page):
             "fa": num(r[8]["text"]), "for": num(r[9]["text"]), "against": num(r[10]["text"]),
             "pct": num(r[11]["text"]), "bonus": num(r[12]["text"]), "pts": num(r[13]["text"]),
         })
-    out["competition"] = t["headings"][0] if t["headings"] else ""
+    heading = t["headings"][0] if t["headings"] else ""
+    return heading, ladder, page.evaluate(SK_GRADES_JS)
+
+
+def scrape_sportskeep(page):
+    """Ladder, fixture and results. If the team has moved division (it's no longer on the
+    configured grade's ladder), check every grade listed on the page and use the one it's in."""
+    out = {}
+    team_id = CFG["sportskeep"]["t"]
+    g = CFG["sportskeep"]["g"]
+    heading, ladder, grades = read_ladder(page, g)
+    if not any(r["teamId"] == team_id for r in ladder):
+        print(f"  team {team_id} not on grade {g} ({heading}); searching other grades")
+        for other in grades:
+            if other == g:
+                continue
+            h, lad, _ = read_ladder(page, other)
+            if any(r["teamId"] == team_id for r in lad):
+                print(f"  found team on grade {other} ({h})")
+                g, heading, ladder = other, h, lad
+                break
+        else:
+            raise RuntimeError(f"team {team_id} not found on any SportsKeep ladder")
+    out["competition"] = heading
+    out["grade"] = g
     out["ladder"] = ladder
 
-    page.goto(sk_url("stadium-team-fixture.php", team=True), wait_until="domcontentloaded")
+    page.goto(sk_url("stadium-team-fixture.php", g, team=True), wait_until="domcontentloaded")
     t = page.evaluate(SK_TABLE_JS)
     out["fixture"] = [
         {"round": num(r[0]["text"]), "opponent": r[1]["text"], "day": r[2]["text"],
@@ -124,7 +153,7 @@ def scrape_sportskeep(page):
         for r in t["rows"][1:] if len(r) >= 6 and r[1]["text"]
     ]
 
-    page.goto(sk_url("stadium-team-results.php", team=True), wait_until="domcontentloaded")
+    page.goto(sk_url("stadium-team-results.php", g, team=True), wait_until="domcontentloaded")
     t = page.evaluate(SK_TABLE_JS)
     out["results"] = [
         {"round": num(r[0]["text"]), "opponent": r[1]["text"], "date": r[2]["text"],
@@ -409,7 +438,7 @@ def main():
 
     new["teamName"] = CFG["teamName"]
     new["sources"] = {
-        "ladder": sk_url("stadium-ladder.php"),
+        "ladder": sk_url("stadium-ladder.php", new.get("grade")),
         "datascore": f"{CFG['datascore']['base']}/IndoorCricket/TeamReports/{CFG['datascore']['teamId']}",
     }
     if errors:
