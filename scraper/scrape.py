@@ -165,6 +165,24 @@ def scrape_sportskeep(page):
 
 # ---------------------------------------------------------------- Datascore stats
 
+def wait_table_settled(page, timeout_s=120):
+    """Wait until the rankings table has rows and its row count has stopped changing
+    for a few seconds (the big grade table redraws in stages)."""
+    last, same_for, waited = -1, 0, 0
+    while waited < timeout_s:
+        n = page.evaluate("document.querySelectorAll('table tr').length")
+        if n > 2 and n == last:
+            same_for += 1
+            if same_for >= 3:
+                return n
+        else:
+            same_for = 0
+        last = n
+        page.wait_for_timeout(1000)
+        waited += 1
+    raise RuntimeError(f"rankings table never settled (last row count {last})")
+
+
 ONE_GAME_BOX_JS = """
 () => {
   const l = [...document.querySelectorAll('label.mud-checkbox')].find(x => /only played one game/i.test(x.innerText));
@@ -187,11 +205,12 @@ def show_one_game_players(page):
         page.evaluate("""() => [...document.querySelectorAll('label.mud-checkbox')]
             .find(x => /only played one game/i.test(x.innerText)).querySelector('input').click()""")
         try:
+            # unticking adds the one-game players, so wait for the table to grow
             page.wait_for_function(
-                f"document.querySelectorAll('table tr').length !== {before}", timeout=120000)
+                f"document.querySelectorAll('table tr').length > {before}", timeout=120000)
         except Exception:
             pass  # row count may not change if nobody was hidden
-        page.wait_for_timeout(2000)
+        wait_table_settled(page)
     if page.evaluate(ONE_GAME_BOX_JS):
         raise RuntimeError("could not untick 'only played one game' filter")
 
@@ -202,7 +221,10 @@ def ds_rankings(page, filter_type):
     page.wait_for_function("document.querySelectorAll('table tr').length > 2", timeout=120000)
     page.wait_for_timeout(1500)  # let Blazor finish rendering rows
     show_one_game_players(page)
+    wait_table_settled(page)
     t = page.evaluate(DS_TABLE_JS)
+    if not t:
+        raise RuntimeError("rankings table not found")
     players = []
     for row in t["rows"]:
         d = dict(zip(t["keys"], row))
