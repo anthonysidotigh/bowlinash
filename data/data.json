@@ -3146,6 +3146,42 @@
   },
   {
    "rank": 68,
+   "playerId": 586736,
+   "name": "Noman Nanji",
+   "team": "SS AUTOMOTIVE - MIPL",
+   "games": 1,
+   "scoring": {
+    "0": 1,
+    "1": 1,
+    "2": 2,
+    "3": 2,
+    "4": 0,
+    "5": 0,
+    "7": 1,
+    "Sun": 4,
+    "Other": 1,
+    "Total": 27
+   },
+   "dismissals": {
+    "B": 0,
+    "C": 0,
+    "RO": 0,
+    "S": 0,
+    "L": 0,
+    "M": 0,
+    "Other": 0,
+    "Total": 0
+   },
+   "runsScored": 27,
+   "outs": 0,
+   "netRuns": 27,
+   "runsAgainst": 0,
+   "wickets": 0,
+   "ngv": 27,
+   "avgNgv": 27
+  },
+  {
+   "rank": 69,
    "playerId": 588527,
    "name": "Saif",
    "team": "VISION BUILDERS",
@@ -3181,7 +3217,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 69,
+   "rank": 70,
    "playerId": 591579,
    "name": "Abhi",
    "team": "SINGLE PLAYERS 2026",
@@ -3217,7 +3253,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 70,
+   "rank": 71,
    "playerId": 593048,
    "name": "Ansh",
    "team": "HOME BUY HELPER",
@@ -3253,7 +3289,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 71,
+   "rank": 72,
    "playerId": 593938,
    "name": "Ninad G",
    "team": "VISION CONSULTANTS",
@@ -3289,7 +3325,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 72,
+   "rank": 73,
    "playerId": 603379,
    "name": "Ross",
    "team": "SECONDARY EXTRA TEAM",
@@ -3325,7 +3361,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 73,
+   "rank": 74,
    "playerId": 604266,
    "name": "Ozzy",
    "team": "PRONG KINGS",
@@ -3361,7 +3397,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 74,
+   "rank": 75,
    "playerId": 604503,
    "name": "Paul",
    "team": "CRICKET SINGLES",
@@ -3397,7 +3433,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 75,
+   "rank": 76,
    "playerId": 605487,
    "name": "Arnav",
    "team": "WHY DID YOU REDEEM IT",
@@ -3433,7 +3469,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 76,
+   "rank": 77,
    "playerId": 576901,
    "name": "Ryan Seefeld",
    "team": "ASHWOOD CRICKET CLUB",
@@ -3469,7 +3505,7 @@
    "avgNgv": 26.12
   },
   {
-   "rank": 77,
+   "rank": 78,
    "playerId": 586885,
    "name": "Aj",
    "team": "BASKET BOWLERS",
@@ -3505,7 +3541,7 @@
    "avgNgv": 26
   },
   {
-   "rank": 78,
+   "rank": 79,
    "playerId": 587477,
    "name": "Ansh",
    "team": "VISION CONSULTANTS",
@@ -3541,7 +3577,7 @@
    "avgNgv": 26
   },
   {
-   "rank": 79,
+   "rank": 80,
    "playerId": 599318,
    "name": "Maulik",
    "team": "MAIL EXPRESS",
@@ -3577,7 +3613,7 @@
    "avgNgv": 26
   },
   {
-   "rank": 80,
+   "rank": 81,
    "playerId": 605468,
    "name": "Shaaz",
    "team": "HOME BUY HELPER",
@@ -3613,7 +3649,7 @@
    "avgNgv": 26
   },
   {
-   "rank": 81,
+   "rank": 82,
    "playerId": 86819,
    "name": "Shreyansh Shah",
    "team": "REGULATORS",
@@ -3649,7 +3685,7 @@
    "avgNgv": 25.67
   },
   {
-   "rank": 82,
+   "rank": 83,
    "playerId": 100647,
    "name": "Asif Taj",
    "team": "VISION CONSULTANTS",
@@ -3682,42 +3718,6 @@
    "runsAgainst": 3,
    "wickets": 6,
    "ngv": 50,
-   "avgNgv": 25
-  },
-  {
-   "rank": 83,
-   "playerId": 586707,
-   "name": "Almohin Dhamani",
-   "team": "YTM GROUP - MIPL",
-   "games": 4,
-   "scoring": {
-    "0": 7,
-    "1": 9,
-    "2": 5,
-    "3": 3,
-    "4": 2,
-    "5": 0,
-    "7": 11,
-    "Sun": 8,
-    "Other": 8,
-    "Total": 148
-   },
-   "dismissals": {
-    "B": 0,
-    "C": 2,
-    "RO": 3,
-    "S": 0,
-    "L": 0,
-    "M": 0,
-    "Other": 0,
-    "Total": 5
-   },
-   "runsScored": 148,
-   "outs": 5,
-   "netRuns": 130,
-   "runsAgainst": 30,
-   "wickets": 5,
-   "ngv": 100,
    "avgNgv": 25
   },
   {
@@ -4154,42 +4154,6 @@
   },
   {
    "rank": 96,
-   "playerId": 586736,
-   "name": "Noman Nanji",
-   "team": "SS AUTOMOTIVE - MIPL",
-   "games": 3,
-   "scoring": {
-    "0": 7,
-    "1": 7,
-    "2": 4,
-    "3": 2,
-    "4": 3,
-    "5": 0,
-    "7": 5,
-    "Sun": 8,
-    "Other": 8,
-    "Total": 92
-   },
-   "dismissals": {
-    "B": 0,
-    "C": 1,
-    "RO": 1,
-    "S": 0,
-    "L": 0,
-    "M": 0,
-    "Other": 0,
-    "Total": 2
-   },
-   "runsScored": 92,
-   "outs": 2,
-   "netRuns": 83,
-   "runsAgainst": 11,
-   "wickets": 4,
-   "ngv": 72,
-   "avgNgv": 24
-  },
-  {
-   "rank": 97,
    "playerId": 592260,
    "name": "Prashant Takkar",
    "team": "FIVE AND A HALF MEN",
@@ -4225,7 +4189,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 98,
+   "rank": 97,
    "playerId": 595405,
    "name": "Salman",
    "team": "VISION BUILDERS",
@@ -4261,7 +4225,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 99,
+   "rank": 98,
    "playerId": 596759,
    "name": "Abhinav Raya",
    "team": "CRICKET SINGLES",
@@ -4297,7 +4261,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 100,
+   "rank": 99,
    "playerId": 602875,
    "name": "Salman",
    "team": "MONEY QUEST",
@@ -4333,7 +4297,43 @@
    "avgNgv": 24
   },
   {
-   "rank": 337,
+   "rank": 100,
+   "playerId": 604129,
+   "name": "Nitin",
+   "team": "ADIPOLI",
+   "games": 1,
+   "scoring": {
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 3,
+    "7": 0,
+    "Sun": 3,
+    "Other": 0,
+    "Total": 34
+   },
+   "dismissals": {
+    "B": 1,
+    "C": 0,
+    "RO": 0,
+    "S": 0,
+    "L": 0,
+    "M": 0,
+    "Other": 0,
+    "Total": 1
+   },
+   "runsScored": 34,
+   "outs": 1,
+   "netRuns": 31,
+   "runsAgainst": 7,
+   "wickets": 3,
+   "ngv": 24,
+   "avgNgv": 24
+  },
+  {
+   "rank": 336,
    "playerId": 566060,
    "name": "Anthony Sidoti",
    "team": "BOWLIN ASHHH",
@@ -4369,7 +4369,7 @@
    "avgNgv": 13.5
   },
   {
-   "rank": 480,
+   "rank": 479,
    "playerId": 566717,
    "name": "James Roche",
    "team": "BOWLIN ASHHH",
@@ -4441,7 +4441,7 @@
    "avgNgv": 7.83
   },
   {
-   "rank": 754,
+   "rank": 750,
    "playerId": 605879,
    "name": "Rail",
    "team": "BOWLIN ASHHH",
@@ -4477,7 +4477,7 @@
    "avgNgv": 6
   },
   {
-   "rank": 831,
+   "rank": 828,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
@@ -4513,7 +4513,7 @@
    "avgNgv": 4.83
   },
   {
-   "rank": 963,
+   "rank": 962,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4549,7 +4549,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 964,
+   "rank": 963,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4621,7 +4621,7 @@
    "avgNgv": 1.14
   },
   {
-   "rank": 1458,
+   "rank": 1453,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
@@ -4657,7 +4657,7 @@
    "avgNgv": -2.8
   },
   {
-   "rank": 1572,
+   "rank": 1569,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4693,7 +4693,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1727,
+   "rank": 1728,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -4729,7 +4729,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 2357,
+   "rank": 2350,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -4765,7 +4765,7 @@
    "avgNgv": -20.5
   },
   {
-   "rank": 2511,
+   "rank": 2503,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4801,7 +4801,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2531,
+   "rank": 2524,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4837,7 +4837,7 @@
    "avgNgv": -38
   },
   {
-   "rank": 2532,
+   "rank": 2525,
    "playerId": 605987,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4873,7 +4873,7 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2558,
+ "gradeCount": 2551,
  "gradeInfo": "Showing grade data from 6/06/2026 to 3/12/2026.",
  "games": [
   {
@@ -5132,8 +5132,5 @@
   "ladder": "https://results.sportskeepglobal.com/vic--box-hill-indoor-sports-centre/stadium-ladder.php?sp=41&g=4111&s=7912&embedded=",
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
- "errors": {
-  "stats": "Locator.is_checked: Timeout 45000ms exceeded."
- },
- "updatedAt": "2026-12-03T00:14:02+00:00"
+ "updatedAt": "2026-12-03T02:36:12+00:00"
 }
