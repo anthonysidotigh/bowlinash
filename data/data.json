@@ -730,7 +730,7 @@
    "avgNgv": -38
   }
  ],
- "teamInfo": "Showing team data from 9/06/2026 to 6/12/2026.",
+ "teamInfo": "Showing team data from 10/06/2026 to 7/12/2026.",
  "gradeTop": [
   {
    "rank": 1,
@@ -4874,7 +4874,7 @@
   }
  ],
  "gradeCount": 2465,
- "gradeInfo": "Showing grade data from 9/06/2026 to 6/12/2026.",
+ "gradeInfo": "Showing grade data from 10/06/2026 to 7/12/2026.",
  "games": [
   {
    "key": "2026-12-02_0817_hit-squad",
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-06T11:19:02+00:00"
+ "updatedAt": "2026-12-06T13:25:59+00:00"
 }
