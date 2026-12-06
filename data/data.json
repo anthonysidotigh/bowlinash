@@ -90,16 +90,16 @@
    "pos": 6,
    "team": "Air Mail",
    "teamId": 13900,
-   "p": 4,
+   "p": 5,
    "w": 0,
-   "l": 3,
+   "l": 4,
    "d": 0,
    "b": 1,
    "ff": 0,
    "fa": 0,
-   "for": 225,
-   "against": 333,
-   "pct": 67.57,
+   "for": 285,
+   "against": 448,
+   "pct": 63.62,
    "bonus": 3,
    "pts": 6
   }
@@ -4405,7 +4405,7 @@
    "avgNgv": 10
   },
   {
-   "rank": 598,
+   "rank": 599,
    "playerId": 566718,
    "name": "Liam Roche",
    "team": "BOWLIN ASHHH",
@@ -4657,7 +4657,7 @@
    "avgNgv": -2.8
   },
   {
-   "rank": 1520,
+   "rank": 1519,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4729,7 +4729,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 2271,
+   "rank": 2270,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-06T10:28:03+00:00"
+ "updatedAt": "2026-12-06T11:19:02+00:00"
 }
