@@ -1130,6 +1130,42 @@
   },
   {
    "rank": 12,
+   "playerId": 606142,
+   "name": "Shook",
+   "team": "GOAT CC",
+   "games": 1,
+   "scoring": {
+    "0": 4,
+    "1": 0,
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "7": 2,
+    "Sun": 1,
+    "Other": 0,
+    "Total": 42
+   },
+   "dismissals": {
+    "B": 0,
+    "C": 0,
+    "RO": 1,
+    "S": 0,
+    "L": 0,
+    "M": 0,
+    "Other": 0,
+    "Total": 1
+   },
+   "runsScored": 42,
+   "outs": 1,
+   "netRuns": 39,
+   "runsAgainst": -5,
+   "wickets": 4,
+   "ngv": 44,
+   "avgNgv": 44
+  },
+  {
+   "rank": 13,
    "playerId": 447579,
    "name": "Rhythm Nathwani",
    "team": "ROCKET RANDOMS",
@@ -1161,42 +1197,6 @@
    "netRuns": 44,
    "runsAgainst": 1,
    "wickets": 2,
-   "ngv": 43,
-   "avgNgv": 43
-  },
-  {
-   "rank": 13,
-   "playerId": 566778,
-   "name": "Rocky Singh",
-   "team": "EASTERN EAGLES",
-   "games": 1,
-   "scoring": {
-    "0": 1,
-    "1": 2,
-    "2": 3,
-    "3": 0,
-    "4": 2,
-    "5": 0,
-    "7": 3,
-    "Sun": 0,
-    "Other": 0,
-    "Total": 37
-   },
-   "dismissals": {
-    "B": 0,
-    "C": 0,
-    "RO": 0,
-    "S": 0,
-    "L": 0,
-    "M": 0,
-    "Other": 0,
-    "Total": 0
-   },
-   "runsScored": 37,
-   "outs": 0,
-   "netRuns": 37,
-   "runsAgainst": -6,
-   "wickets": 3,
    "ngv": 43,
    "avgNgv": 43
   },
@@ -4405,7 +4405,7 @@
    "avgNgv": 10
   },
   {
-   "rank": 597,
+   "rank": 598,
    "playerId": 566718,
    "name": "Liam Roche",
    "team": "BOWLIN ASHHH",
@@ -4477,7 +4477,7 @@
    "avgNgv": 6
   },
   {
-   "rank": 797,
+   "rank": 798,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
@@ -4513,7 +4513,7 @@
    "avgNgv": 4.83
   },
   {
-   "rank": 926,
+   "rank": 929,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4549,7 +4549,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 927,
+   "rank": 930,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4585,7 +4585,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 1067,
+   "rank": 1071,
    "playerId": 566719,
    "name": "Alex Desaram",
    "team": "BOWLIN ASHHH",
@@ -4621,7 +4621,7 @@
    "avgNgv": 1.14
   },
   {
-   "rank": 1405,
+   "rank": 1409,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
@@ -4657,7 +4657,7 @@
    "avgNgv": -2.8
   },
   {
-   "rank": 1518,
+   "rank": 1520,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4693,7 +4693,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1673,
+   "rank": 1677,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -4729,7 +4729,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 2266,
+   "rank": 2271,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -4765,7 +4765,7 @@
    "avgNgv": -20.5
   },
   {
-   "rank": 2413,
+   "rank": 2418,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4801,7 +4801,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2434,
+   "rank": 2439,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4837,7 +4837,7 @@
    "avgNgv": -38
   },
   {
-   "rank": 2435,
+   "rank": 2440,
    "playerId": 605987,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4873,7 +4873,7 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2460,
+ "gradeCount": 2465,
  "gradeInfo": "Showing grade data from 9/06/2026 to 6/12/2026.",
  "games": [
   {
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-06T09:32:19+00:00"
+ "updatedAt": "2026-12-06T10:28:03+00:00"
 }
