@@ -111,7 +111,7 @@
    "day": "Wednesday",
    "date": "09 Dec 26",
    "time": "8:15pm",
-   "court": "Court2"
+   "court": "Court3"
   },
   {
    "round": 7,
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-07T11:19:25+00:00"
+ "updatedAt": "2026-12-07T12:25:40+00:00"
 }
