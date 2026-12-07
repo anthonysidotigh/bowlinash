@@ -1202,42 +1202,6 @@
   },
   {
    "rank": 14,
-   "playerId": 587218,
-   "name": "Shamil",
-   "team": "L.B.W.",
-   "games": 1,
-   "scoring": {
-    "0": 3,
-    "1": 2,
-    "2": 2,
-    "3": 2,
-    "4": 0,
-    "5": 0,
-    "7": 1,
-    "Sun": 3,
-    "Other": 2,
-    "Total": 34
-   },
-   "dismissals": {
-    "B": 0,
-    "C": 1,
-    "RO": 0,
-    "S": 0,
-    "L": 0,
-    "M": 0,
-    "Other": 0,
-    "Total": 1
-   },
-   "runsScored": 34,
-   "outs": 1,
-   "netRuns": 31,
-   "runsAgainst": -11,
-   "wickets": 4,
-   "ngv": 42,
-   "avgNgv": 42
-  },
-  {
-   "rank": 15,
    "playerId": 600298,
    "name": "Armaan",
    "team": "MIDDLE STUMP",
@@ -1273,7 +1237,7 @@
    "avgNgv": 42
   },
   {
-   "rank": 16,
+   "rank": 15,
    "playerId": 601583,
    "name": "Lincoln",
    "team": "SIX HITTERS",
@@ -1307,6 +1271,42 @@
    "wickets": 2,
    "ngv": 42,
    "avgNgv": 42
+  },
+  {
+   "rank": 16,
+   "playerId": 503390,
+   "name": "Fahad Y",
+   "team": "MARKHOR",
+   "games": 1,
+   "scoring": {
+    "0": 0,
+    "1": 6,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 0,
+    "7": 3,
+    "Sun": 0,
+    "Other": 0,
+    "Total": 36
+   },
+   "dismissals": {
+    "B": 0,
+    "C": 0,
+    "RO": 0,
+    "S": 0,
+    "L": 0,
+    "M": 0,
+    "Other": 0,
+    "Total": 0
+   },
+   "runsScored": 36,
+   "outs": 0,
+   "netRuns": 36,
+   "runsAgainst": -4,
+   "wickets": 3,
+   "ngv": 40,
+   "avgNgv": 40
   },
   {
    "rank": 17,
@@ -4333,7 +4333,7 @@
    "avgNgv": 23.5
   },
   {
-   "rank": 323,
+   "rank": 321,
    "playerId": 566060,
    "name": "Anthony Sidoti",
    "team": "BOWLIN ASHHH",
@@ -4369,7 +4369,7 @@
    "avgNgv": 13.5
   },
   {
-   "rank": 457,
+   "rank": 453,
    "playerId": 566717,
    "name": "James Roche",
    "team": "BOWLIN ASHHH",
@@ -4405,7 +4405,7 @@
    "avgNgv": 10
   },
   {
-   "rank": 599,
+   "rank": 595,
    "playerId": 566718,
    "name": "Liam Roche",
    "team": "BOWLIN ASHHH",
@@ -4477,7 +4477,7 @@
    "avgNgv": 6
   },
   {
-   "rank": 798,
+   "rank": 793,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
@@ -4513,7 +4513,7 @@
    "avgNgv": 4.83
   },
   {
-   "rank": 929,
+   "rank": 923,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4549,7 +4549,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 930,
+   "rank": 924,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4585,7 +4585,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 1071,
+   "rank": 1066,
    "playerId": 566719,
    "name": "Alex Desaram",
    "team": "BOWLIN ASHHH",
@@ -4621,7 +4621,7 @@
    "avgNgv": 1.14
   },
   {
-   "rank": 1409,
+   "rank": 1400,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
@@ -4657,7 +4657,7 @@
    "avgNgv": -2.8
   },
   {
-   "rank": 1519,
+   "rank": 1513,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4693,7 +4693,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1677,
+   "rank": 1669,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -4729,7 +4729,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 2270,
+   "rank": 2262,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -4765,7 +4765,7 @@
    "avgNgv": -20.5
   },
   {
-   "rank": 2418,
+   "rank": 2407,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4801,7 +4801,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2439,
+   "rank": 2428,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4837,7 +4837,7 @@
    "avgNgv": -38
   },
   {
-   "rank": 2440,
+   "rank": 2429,
    "playerId": 605987,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4873,7 +4873,7 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2465,
+ "gradeCount": 2454,
  "gradeInfo": "Showing grade data from 10/06/2026 to 7/12/2026.",
  "games": [
   {
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-06T13:25:59+00:00"
+ "updatedAt": "2026-12-07T08:59:48+00:00"
 }
