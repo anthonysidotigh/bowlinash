@@ -106,14 +106,6 @@
  ],
  "fixture": [
   {
-   "round": 6,
-   "opponent": "Glenferrie Meats",
-   "day": "Wednesday",
-   "date": "09 Dec 26",
-   "time": "8:15pm",
-   "court": "Court3"
-  },
-  {
    "round": 7,
    "opponent": "Air Mail",
    "day": "Thursday",
@@ -738,7 +730,7 @@
    "avgNgv": -38
   }
  ],
- "teamInfo": "Showing team data from 12/06/2026 to 9/12/2026.",
+ "teamInfo": "Showing team data from 13/06/2026 to 10/12/2026.",
  "gradeTop": [
   {
    "rank": 1,
@@ -4882,7 +4874,7 @@
   }
  ],
  "gradeCount": 2432,
- "gradeInfo": "Showing grade data from 12/06/2026 to 9/12/2026.",
+ "gradeInfo": "Showing grade data from 13/06/2026 to 10/12/2026.",
  "games": [
   {
    "key": "2026-12-09_0823_glenferrie-meats",
@@ -5141,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-09T12:45:10+00:00"
+ "updatedAt": "2026-12-09T14:35:01+00:00"
 }
