@@ -194,18 +194,18 @@
    "playerId": 566060,
    "name": "Anthony Sidoti",
    "team": "BOWLIN ASHHH",
-   "games": 2,
+   "games": 3,
    "scoring": {
     "0": 6,
-    "1": 6,
-    "2": 3,
-    "3": 4,
-    "4": 0,
+    "1": 7,
+    "2": 4,
+    "3": 6,
+    "4": 1,
     "5": 0,
-    "7": 3,
-    "Sun": 2,
+    "7": 5,
+    "Sun": 4,
     "Other": 0,
-    "Total": 52
+    "Total": 83
    },
    "dismissals": {
     "B": 0,
@@ -217,16 +217,52 @@
     "Other": 0,
     "Total": 2
    },
-   "runsScored": 52,
+   "runsScored": 83,
    "outs": 2,
-   "netRuns": 46,
-   "runsAgainst": 19,
-   "wickets": 0,
-   "ngv": 27,
-   "avgNgv": 13.5
+   "netRuns": 77,
+   "runsAgainst": 21,
+   "wickets": 1,
+   "ngv": 56,
+   "avgNgv": 18.67
   },
   {
    "rank": 2,
+   "playerId": 566718,
+   "name": "Liam Roche",
+   "team": "BOWLIN ASHHH",
+   "games": 7,
+   "scoring": {
+    "0": 9,
+    "1": 18,
+    "2": 10,
+    "3": 7,
+    "4": 5,
+    "5": 3,
+    "7": 8,
+    "Sun": 20,
+    "Other": 2,
+    "Total": 198
+   },
+   "dismissals": {
+    "B": 4,
+    "C": 3,
+    "RO": 2,
+    "S": 0,
+    "L": 0,
+    "M": 0,
+    "Other": 0,
+    "Total": 9
+   },
+   "runsScored": 198,
+   "outs": 9,
+   "netRuns": 162,
+   "runsAgainst": 88,
+   "wickets": 11,
+   "ngv": 74,
+   "avgNgv": 10.57
+  },
+  {
+   "rank": 3,
    "playerId": 566717,
    "name": "James Roche",
    "team": "BOWLIN ASHHH",
@@ -260,42 +296,6 @@
    "wickets": 4,
    "ngv": 20,
    "avgNgv": 10
-  },
-  {
-   "rank": 3,
-   "playerId": 566718,
-   "name": "Liam Roche",
-   "team": "BOWLIN ASHHH",
-   "games": 6,
-   "scoring": {
-    "0": 9,
-    "1": 17,
-    "2": 9,
-    "3": 7,
-    "4": 5,
-    "5": 3,
-    "7": 5,
-    "Sun": 15,
-    "Other": 1,
-    "Total": 163
-   },
-   "dismissals": {
-    "B": 3,
-    "C": 2,
-    "RO": 2,
-    "S": 0,
-    "L": 0,
-    "M": 0,
-    "Other": 0,
-    "Total": 7
-   },
-   "runsScored": 163,
-   "outs": 7,
-   "netRuns": 133,
-   "runsAgainst": 86,
-   "wickets": 8,
-   "ngv": 47,
-   "avgNgv": 7.83
   },
   {
    "rank": 4,
@@ -338,36 +338,36 @@
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
-   "games": 6,
+   "games": 7,
    "scoring": {
-    "0": 8,
-    "1": 16,
-    "2": 6,
-    "3": 6,
-    "4": 4,
-    "5": 1,
+    "0": 10,
+    "1": 17,
+    "2": 9,
+    "3": 8,
+    "4": 5,
+    "5": 2,
     "7": 9,
-    "Sun": 18,
+    "Sun": 19,
     "Other": 0,
-    "Total": 167
+    "Total": 192
    },
    "dismissals": {
     "B": 0,
-    "C": 6,
-    "RO": 2,
+    "C": 7,
+    "RO": 3,
     "S": 0,
     "L": 0,
     "M": 0,
     "Other": 0,
-    "Total": 8
+    "Total": 10
    },
-   "runsScored": 167,
-   "outs": 8,
-   "netRuns": 137,
-   "runsAgainst": 108,
-   "wickets": 6,
-   "ngv": 29,
-   "avgNgv": 4.83
+   "runsScored": 192,
+   "outs": 10,
+   "netRuns": 156,
+   "runsAgainst": 133,
+   "wickets": 7,
+   "ngv": 23,
+   "avgNgv": 3.29
   },
   {
    "rank": 6,
@@ -446,54 +446,54 @@
    "playerId": 566719,
    "name": "Alex Desaram",
    "team": "BOWLIN ASHHH",
-   "games": 7,
+   "games": 8,
    "scoring": {
-    "0": 4,
-    "1": 19,
+    "0": 8,
+    "1": 24,
     "2": 6,
     "3": 9,
     "4": 7,
     "5": 10,
-    "7": 3,
-    "Sun": 13,
+    "7": 5,
+    "Sun": 14,
     "Other": 5,
-    "Total": 198
+    "Total": 220
    },
    "dismissals": {
     "B": 0,
-    "C": 4,
+    "C": 5,
     "RO": 2,
     "S": 0,
     "L": 0,
     "M": 0,
     "Other": 0,
-    "Total": 6
+    "Total": 7
    },
-   "runsScored": 198,
-   "outs": 6,
-   "netRuns": 177,
-   "runsAgainst": 169,
-   "wickets": 3,
-   "ngv": 8,
-   "avgNgv": 1.14
+   "runsScored": 220,
+   "outs": 7,
+   "netRuns": 196,
+   "runsAgainst": 196,
+   "wickets": 5,
+   "ngv": 0,
+   "avgNgv": 0
   },
   {
    "rank": 9,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
-   "games": 5,
+   "games": 6,
    "scoring": {
-    "0": 9,
-    "1": 13,
-    "2": 10,
+    "0": 11,
+    "1": 18,
+    "2": 11,
     "3": 4,
     "4": 3,
     "5": 0,
     "7": 0,
-    "Sun": 16,
+    "Sun": 20,
     "Other": 8,
-    "Total": 98
+    "Total": 113
    },
    "dismissals": {
     "B": 1,
@@ -505,13 +505,13 @@
     "Other": 0,
     "Total": 4
    },
-   "runsScored": 98,
+   "runsScored": 113,
    "outs": 4,
-   "netRuns": 77,
-   "runsAgainst": 91,
-   "wickets": 6,
-   "ngv": -14,
-   "avgNgv": -2.8
+   "netRuns": 92,
+   "runsAgainst": 113,
+   "wickets": 9,
+   "ngv": -21,
+   "avgNgv": -3.5
   },
   {
    "rank": 10,
@@ -590,18 +590,18 @@
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
-   "games": 6,
+   "games": 7,
    "scoring": {
-    "0": 22,
-    "1": 28,
-    "2": 8,
-    "3": 0,
+    "0": 23,
+    "1": 32,
+    "2": 12,
+    "3": 1,
     "4": 0,
     "5": 0,
     "7": 0,
-    "Sun": 12,
+    "Sun": 17,
     "Other": 1,
-    "Total": 70
+    "Total": 96
    },
    "dismissals": {
     "B": 0,
@@ -613,13 +613,13 @@
     "Other": 0,
     "Total": 6
    },
-   "runsScored": 70,
+   "runsScored": 96,
    "outs": 6,
-   "netRuns": 40,
-   "runsAgainst": 163,
-   "wickets": 6,
-   "ngv": -123,
-   "avgNgv": -20.5
+   "netRuns": 66,
+   "runsAgainst": 169,
+   "wickets": 9,
+   "ngv": -103,
+   "avgNgv": -14.71
   },
   {
    "rank": 13,
@@ -4333,22 +4333,22 @@
    "avgNgv": 23
   },
   {
-   "rank": 319,
+   "rank": 181,
    "playerId": 566060,
    "name": "Anthony Sidoti",
    "team": "BOWLIN ASHHH",
-   "games": 2,
+   "games": 3,
    "scoring": {
     "0": 6,
-    "1": 6,
-    "2": 3,
-    "3": 4,
-    "4": 0,
+    "1": 7,
+    "2": 4,
+    "3": 6,
+    "4": 1,
     "5": 0,
-    "7": 3,
-    "Sun": 2,
+    "7": 5,
+    "Sun": 4,
     "Other": 0,
-    "Total": 52
+    "Total": 83
    },
    "dismissals": {
     "B": 0,
@@ -4360,13 +4360,49 @@
     "Other": 0,
     "Total": 2
    },
-   "runsScored": 52,
+   "runsScored": 83,
    "outs": 2,
-   "netRuns": 46,
-   "runsAgainst": 19,
-   "wickets": 0,
-   "ngv": 27,
-   "avgNgv": 13.5
+   "netRuns": 77,
+   "runsAgainst": 21,
+   "wickets": 1,
+   "ngv": 56,
+   "avgNgv": 18.67
+  },
+  {
+   "rank": 430,
+   "playerId": 566718,
+   "name": "Liam Roche",
+   "team": "BOWLIN ASHHH",
+   "games": 7,
+   "scoring": {
+    "0": 9,
+    "1": 18,
+    "2": 10,
+    "3": 7,
+    "4": 5,
+    "5": 3,
+    "7": 8,
+    "Sun": 20,
+    "Other": 2,
+    "Total": 198
+   },
+   "dismissals": {
+    "B": 4,
+    "C": 3,
+    "RO": 2,
+    "S": 0,
+    "L": 0,
+    "M": 0,
+    "Other": 0,
+    "Total": 9
+   },
+   "runsScored": 198,
+   "outs": 9,
+   "netRuns": 162,
+   "runsAgainst": 88,
+   "wickets": 11,
+   "ngv": 74,
+   "avgNgv": 10.57
   },
   {
    "rank": 446,
@@ -4405,43 +4441,7 @@
    "avgNgv": 10
   },
   {
-   "rank": 586,
-   "playerId": 566718,
-   "name": "Liam Roche",
-   "team": "BOWLIN ASHHH",
-   "games": 6,
-   "scoring": {
-    "0": 9,
-    "1": 17,
-    "2": 9,
-    "3": 7,
-    "4": 5,
-    "5": 3,
-    "7": 5,
-    "Sun": 15,
-    "Other": 1,
-    "Total": 163
-   },
-   "dismissals": {
-    "B": 3,
-    "C": 2,
-    "RO": 2,
-    "S": 0,
-    "L": 0,
-    "M": 0,
-    "Other": 0,
-    "Total": 7
-   },
-   "runsScored": 163,
-   "outs": 7,
-   "netRuns": 133,
-   "runsAgainst": 86,
-   "wickets": 8,
-   "ngv": 47,
-   "avgNgv": 7.83
-  },
-  {
-   "rank": 708,
+   "rank": 706,
    "playerId": 605879,
    "name": "Rail",
    "team": "BOWLIN ASHHH",
@@ -4477,43 +4477,43 @@
    "avgNgv": 6
   },
   {
-   "rank": 790,
+   "rank": 867,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
-   "games": 6,
+   "games": 7,
    "scoring": {
-    "0": 8,
-    "1": 16,
-    "2": 6,
-    "3": 6,
-    "4": 4,
-    "5": 1,
+    "0": 10,
+    "1": 17,
+    "2": 9,
+    "3": 8,
+    "4": 5,
+    "5": 2,
     "7": 9,
-    "Sun": 18,
+    "Sun": 19,
     "Other": 0,
-    "Total": 167
+    "Total": 192
    },
    "dismissals": {
     "B": 0,
-    "C": 6,
-    "RO": 2,
+    "C": 7,
+    "RO": 3,
     "S": 0,
     "L": 0,
     "M": 0,
     "Other": 0,
-    "Total": 8
+    "Total": 10
    },
-   "runsScored": 167,
-   "outs": 8,
-   "netRuns": 137,
-   "runsAgainst": 108,
-   "wickets": 6,
-   "ngv": 29,
-   "avgNgv": 4.83
+   "runsScored": 192,
+   "outs": 10,
+   "netRuns": 156,
+   "runsAgainst": 133,
+   "wickets": 7,
+   "ngv": 23,
+   "avgNgv": 3.29
   },
   {
-   "rank": 917,
+   "rank": 915,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4549,7 +4549,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 918,
+   "rank": 916,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4585,58 +4585,58 @@
    "avgNgv": 3
   },
   {
-   "rank": 1060,
+   "rank": 1147,
    "playerId": 566719,
    "name": "Alex Desaram",
    "team": "BOWLIN ASHHH",
-   "games": 7,
+   "games": 8,
    "scoring": {
-    "0": 4,
-    "1": 19,
+    "0": 8,
+    "1": 24,
     "2": 6,
     "3": 9,
     "4": 7,
     "5": 10,
-    "7": 3,
-    "Sun": 13,
+    "7": 5,
+    "Sun": 14,
     "Other": 5,
-    "Total": 198
+    "Total": 220
    },
    "dismissals": {
     "B": 0,
-    "C": 4,
+    "C": 5,
     "RO": 2,
     "S": 0,
     "L": 0,
     "M": 0,
     "Other": 0,
-    "Total": 6
+    "Total": 7
    },
-   "runsScored": 198,
-   "outs": 6,
-   "netRuns": 177,
-   "runsAgainst": 169,
-   "wickets": 3,
-   "ngv": 8,
-   "avgNgv": 1.14
+   "runsScored": 220,
+   "outs": 7,
+   "netRuns": 196,
+   "runsAgainst": 196,
+   "wickets": 5,
+   "ngv": 0,
+   "avgNgv": 0
   },
   {
-   "rank": 1387,
+   "rank": 1439,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
-   "games": 5,
+   "games": 6,
    "scoring": {
-    "0": 9,
-    "1": 13,
-    "2": 10,
+    "0": 11,
+    "1": 18,
+    "2": 11,
     "3": 4,
     "4": 3,
     "5": 0,
     "7": 0,
-    "Sun": 16,
+    "Sun": 20,
     "Other": 8,
-    "Total": 98
+    "Total": 113
    },
    "dismissals": {
     "B": 1,
@@ -4648,16 +4648,16 @@
     "Other": 0,
     "Total": 4
    },
-   "runsScored": 98,
+   "runsScored": 113,
    "outs": 4,
-   "netRuns": 77,
-   "runsAgainst": 91,
-   "wickets": 6,
-   "ngv": -14,
-   "avgNgv": -2.8
+   "netRuns": 92,
+   "runsAgainst": 113,
+   "wickets": 9,
+   "ngv": -21,
+   "avgNgv": -3.5
   },
   {
-   "rank": 1496,
+   "rank": 1494,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4693,7 +4693,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1648,
+   "rank": 1649,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -4729,22 +4729,22 @@
    "avgNgv": -6
   },
   {
-   "rank": 2235,
+   "rank": 2088,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
-   "games": 6,
+   "games": 7,
    "scoring": {
-    "0": 22,
-    "1": 28,
-    "2": 8,
-    "3": 0,
+    "0": 23,
+    "1": 32,
+    "2": 12,
+    "3": 1,
     "4": 0,
     "5": 0,
     "7": 0,
-    "Sun": 12,
+    "Sun": 17,
     "Other": 1,
-    "Total": 70
+    "Total": 96
    },
    "dismissals": {
     "B": 0,
@@ -4756,16 +4756,16 @@
     "Other": 0,
     "Total": 6
    },
-   "runsScored": 70,
+   "runsScored": 96,
    "outs": 6,
-   "netRuns": 40,
-   "runsAgainst": 163,
-   "wickets": 6,
-   "ngv": -123,
-   "avgNgv": -20.5
+   "netRuns": 66,
+   "runsAgainst": 169,
+   "wickets": 9,
+   "ngv": -103,
+   "avgNgv": -14.71
   },
   {
-   "rank": 2381,
+   "rank": 2384,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4801,7 +4801,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2402,
+   "rank": 2405,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4837,7 +4837,7 @@
    "avgNgv": -38
   },
   {
-   "rank": 2403,
+   "rank": 2406,
    "playerId": 605987,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4873,9 +4873,34 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2427,
+ "gradeCount": 2430,
  "gradeInfo": "Showing grade data from 12/06/2026 to 9/12/2026.",
  "games": [
+  {
+   "key": "2026-12-09_0823_glenferrie-meats",
+   "label": "09/12/2026 08:23 against GLENFERRIE MEATS",
+   "date": "2026-12-09",
+   "time": "08:23",
+   "opponent": "Glenferrie Meats",
+   "reports": {
+    "captains-report": "reports/2026-12-09_0823_glenferrie-meats/captains-report.pdf",
+    "score-sheet-report": "reports/2026-12-09_0823_glenferrie-meats/score-sheet-report.pdf",
+    "team-report": "reports/2026-12-09_0823_glenferrie-meats/team-report.pdf",
+    "player-report": "reports/2026-12-09_0823_glenferrie-meats/player-report.pdf",
+    "combined-player-and-team-report": "reports/2026-12-09_0823_glenferrie-meats/combined-player-and-team-report.pdf",
+    "combined-team-and-score-sheet-report": "reports/2026-12-09_0823_glenferrie-meats/combined-team-and-score-sheet-report.pdf",
+    "player-ranking-report": "reports/2026-12-09_0823_glenferrie-meats/player-ranking-report.pdf"
+   },
+   "thumbs": {
+    "captains-report": "reports/2026-12-09_0823_glenferrie-meats/captains-report.webp",
+    "score-sheet-report": "reports/2026-12-09_0823_glenferrie-meats/score-sheet-report.webp",
+    "team-report": "reports/2026-12-09_0823_glenferrie-meats/team-report.webp",
+    "player-report": "reports/2026-12-09_0823_glenferrie-meats/player-report.webp",
+    "combined-player-and-team-report": "reports/2026-12-09_0823_glenferrie-meats/combined-player-and-team-report.webp",
+    "combined-team-and-score-sheet-report": "reports/2026-12-09_0823_glenferrie-meats/combined-team-and-score-sheet-report.webp",
+    "player-ranking-report": "reports/2026-12-09_0823_glenferrie-meats/player-ranking-report.webp"
+   }
+  },
   {
    "key": "2026-12-02_0817_hit-squad",
    "label": "02/12/2026 08:17 against HIT SQUAD",
@@ -5100,31 +5125,6 @@
     "combined-team-and-score-sheet-report": "reports/2026-02-11_0717_raj-friends/combined-team-and-score-sheet-report.webp",
     "player-ranking-report": "reports/2026-02-11_0717_raj-friends/player-ranking-report.webp"
    }
-  },
-  {
-   "key": "2026-02-04_0919_bloody-mupps",
-   "label": "04/02/2026 09:19 against BLOODY MUPPS",
-   "date": "2026-02-04",
-   "time": "09:19",
-   "opponent": "Bloody Mupps",
-   "reports": {
-    "captains-report": "reports/2026-02-04_0919_bloody-mupps/captains-report.pdf",
-    "score-sheet-report": "reports/2026-02-04_0919_bloody-mupps/score-sheet-report.pdf",
-    "team-report": "reports/2026-02-04_0919_bloody-mupps/team-report.pdf",
-    "player-report": "reports/2026-02-04_0919_bloody-mupps/player-report.pdf",
-    "combined-player-and-team-report": "reports/2026-02-04_0919_bloody-mupps/combined-player-and-team-report.pdf",
-    "combined-team-and-score-sheet-report": "reports/2026-02-04_0919_bloody-mupps/combined-team-and-score-sheet-report.pdf",
-    "player-ranking-report": "reports/2026-02-04_0919_bloody-mupps/player-ranking-report.pdf"
-   },
-   "thumbs": {
-    "captains-report": "reports/2026-02-04_0919_bloody-mupps/captains-report.webp",
-    "score-sheet-report": "reports/2026-02-04_0919_bloody-mupps/score-sheet-report.webp",
-    "team-report": "reports/2026-02-04_0919_bloody-mupps/team-report.webp",
-    "player-report": "reports/2026-02-04_0919_bloody-mupps/player-report.webp",
-    "combined-player-and-team-report": "reports/2026-02-04_0919_bloody-mupps/combined-player-and-team-report.webp",
-    "combined-team-and-score-sheet-report": "reports/2026-02-04_0919_bloody-mupps/combined-team-and-score-sheet-report.webp",
-    "player-ranking-report": "reports/2026-02-04_0919_bloody-mupps/player-ranking-report.webp"
-   }
   }
  ],
  "teamName": "Bowlin Ashhh",
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-09T09:25:02+00:00"
+ "updatedAt": "2026-12-09T11:10:48+00:00"
 }
