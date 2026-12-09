@@ -54,37 +54,37 @@
   },
   {
    "pos": 4,
-   "team": "Glenferrie Meats",
-   "teamId": 13886,
-   "p": 5,
-   "w": 1,
+   "team": "Bowlin Ashhh",
+   "teamId": 13293,
+   "p": 6,
+   "w": 2,
    "l": 4,
    "d": 0,
    "b": 0,
    "ff": 0,
    "fa": 0,
-   "for": 364,
-   "against": 582,
-   "pct": 62.54,
+   "for": 602,
+   "against": 699,
+   "pct": 86.12,
    "bonus": 5,
-   "pts": 9
+   "pts": 13
   },
   {
    "pos": 5,
-   "team": "Bowlin Ashhh",
-   "teamId": 13293,
-   "p": 5,
+   "team": "Glenferrie Meats",
+   "teamId": 13886,
+   "p": 6,
    "w": 1,
-   "l": 4,
+   "l": 5,
    "d": 0,
    "b": 0,
    "ff": 0,
    "fa": 0,
-   "for": 463,
-   "against": 615,
-   "pct": 75.28,
-   "bonus": 2,
-   "pts": 6
+   "for": 448,
+   "against": 721,
+   "pct": 62.14,
+   "bonus": 5,
+   "pts": 9
   },
   {
    "pos": 6,
@@ -186,6 +186,14 @@
    "result": "Lose",
    "score": "94-142",
    "points": 0
+  },
+  {
+   "round": 6,
+   "opponent": "Glenferrie Meats",
+   "date": "09 Dec 26",
+   "result": "Win",
+   "score": "139-84",
+   "points": 7
   }
  ],
  "teamPlayers": [
@@ -5133,5 +5141,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-09T11:29:37+00:00"
+ "updatedAt": "2026-12-09T12:45:10+00:00"
 }
