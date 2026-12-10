@@ -5136,7 +5136,7 @@
  "errors": {
   "stats": "Page.goto: Timeout 45000ms exceeded.",
   "grade": "Page.wait_for_function: Timeout 120000ms exceeded.",
-  "reports": "Page.wait_for_selector: Timeout 60000ms exceeded."
+  "reports": "Datascore game list never appeared | home route: Locator.wait_for: Timeout 60000ms exceeded. | url=https://reports.datascore.com.au/IndoorCricket/TeamReports/17768 text=Action Indoor Sports Box Hill |  | Team Reports For Team BOWLIN ASHHH in grade Action 6+. |  | SHOW PLAYER STATS FOR GRADE | SHOW PLAYER STATS FOR JUST TEAM | Select Game... |  | Captains Report |  | Score Sheet Report |  | Team Report |  | Player Report |  | Combined Player and Team Report |  | Combined Team and Score Sheet Report |  | Player Ranking Report |  | Copyright \u00a9 2010-2026 Datascore - Privacy | Datascore Web Reports, Version 3.1.1.1"
  },
- "updatedAt": "2026-12-10T19:01:22+00:00"
+ "updatedAt": "2026-12-10T20:26:07+00:00"
 }
