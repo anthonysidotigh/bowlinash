@@ -5133,8 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "errors": {
-  "stats": "Page.wait_for_function: Timeout 120000ms exceeded."
- },
- "updatedAt": "2026-12-10T22:57:41+00:00"
+ "updatedAt": "2026-12-10T23:59:28+00:00"
 }
