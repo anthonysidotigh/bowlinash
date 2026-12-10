@@ -5134,8 +5134,9 @@
  },
  "grade": 4112,
  "errors": {
+  "stats": "Page.goto: Timeout 45000ms exceeded.",
   "grade": "Page.wait_for_function: Timeout 120000ms exceeded.",
   "reports": "Page.wait_for_selector: Timeout 60000ms exceeded."
  },
- "updatedAt": "2026-12-10T17:45:02+00:00"
+ "updatedAt": "2026-12-10T19:01:22+00:00"
 }
