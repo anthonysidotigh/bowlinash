@@ -5,52 +5,52 @@
    "pos": 1,
    "team": "Powerhouse",
    "teamId": 13530,
-   "p": 5,
-   "w": 3,
+   "p": 6,
+   "w": 4,
    "l": 2,
    "d": 0,
    "b": 0,
    "ff": 0,
    "fa": 0,
-   "for": 560,
-   "against": 481,
-   "pct": 116.42,
-   "bonus": 8,
-   "pts": 20
+   "for": 691,
+   "against": 534,
+   "pct": 129.4,
+   "bonus": 10,
+   "pts": 26
   },
   {
    "pos": 2,
    "team": "Bloody Mupps",
    "teamId": 474,
-   "p": 5,
-   "w": 3,
+   "p": 6,
+   "w": 4,
    "l": 2,
    "d": 0,
    "b": 0,
    "ff": 0,
    "fa": 0,
-   "for": 604,
-   "against": 525,
-   "pct": 115.05,
-   "bonus": 7,
-   "pts": 19
+   "for": 673,
+   "against": 565,
+   "pct": 119.12,
+   "bonus": 9,
+   "pts": 25
   },
   {
    "pos": 3,
    "team": "Sandpaper Supremacy",
    "teamId": 12433,
-   "p": 5,
+   "p": 6,
    "w": 2,
-   "l": 3,
+   "l": 4,
    "d": 0,
    "b": 0,
    "ff": 0,
    "fa": 0,
-   "for": 462,
-   "against": 585,
-   "pct": 78.97,
-   "bonus": 7,
-   "pts": 15
+   "for": 515,
+   "against": 716,
+   "pct": 71.93,
+   "bonus": 8,
+   "pts": 16
   },
   {
    "pos": 4,
@@ -90,18 +90,18 @@
    "pos": 6,
    "team": "Air Mail",
    "teamId": 13900,
-   "p": 5,
+   "p": 6,
    "w": 0,
-   "l": 4,
+   "l": 5,
    "d": 0,
    "b": 1,
    "ff": 0,
    "fa": 0,
-   "for": 285,
-   "against": 448,
-   "pct": 63.62,
-   "bonus": 3,
-   "pts": 6
+   "for": 325,
+   "against": 517,
+   "pct": 62.86,
+   "bonus": 4,
+   "pts": 7
   }
  ],
  "fixture": [
@@ -118,7 +118,7 @@
    "opponent": "Sandpaper Supremacy",
    "day": "Sunday",
    "date": "20 Dec 26",
-   "time": "5:15pm",
+   "time": "5:45pm",
    "court": "Court1"
   },
   {
@@ -5136,7 +5136,7 @@
  "errors": {
   "stats": "Page.goto: Timeout 45000ms exceeded.",
   "grade": "Page.wait_for_function: Timeout 120000ms exceeded.",
-  "reports": "Page.goto: Timeout 45000ms exceeded."
+  "reports": "Page.wait_for_selector: Timeout 60000ms exceeded."
  },
- "updatedAt": "2026-12-10T11:41:55+00:00"
+ "updatedAt": "2026-12-10T12:29:24+00:00"
 }
