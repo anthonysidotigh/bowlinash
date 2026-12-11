@@ -4226,6 +4226,42 @@
   },
   {
    "rank": 98,
+   "playerId": 566068,
+   "name": "Adnan Karim",
+   "team": "MONEY QUEST",
+   "games": 1,
+   "scoring": {
+    "0": 0,
+    "1": 4,
+    "2": 3,
+    "3": 1,
+    "4": 1,
+    "5": 0,
+    "7": 1,
+    "Sun": 4,
+    "Other": 0,
+    "Total": 33
+   },
+   "dismissals": {
+    "B": 0,
+    "C": 0,
+    "RO": 0,
+    "S": 0,
+    "L": 0,
+    "M": 0,
+    "Other": 0,
+    "Total": 0
+   },
+   "runsScored": 33,
+   "outs": 0,
+   "netRuns": 33,
+   "runsAgainst": 10,
+   "wickets": 3,
+   "ngv": 23,
+   "avgNgv": 23
+  },
+  {
+   "rank": 99,
    "playerId": 588724,
    "name": "Tushar",
    "team": "FIVE AND A HALF MEN",
@@ -4261,7 +4297,7 @@
    "avgNgv": 23
   },
   {
-   "rank": 99,
+   "rank": 100,
    "playerId": 589889,
    "name": "Hamish",
    "team": "NUNAWADING A",
@@ -4297,43 +4333,7 @@
    "avgNgv": 23
   },
   {
-   "rank": 100,
-   "playerId": 591410,
-   "name": "Ritam",
-   "team": "HIT SQUAD",
-   "games": 1,
-   "scoring": {
-    "0": 0,
-    "1": 1,
-    "2": 0,
-    "3": 5,
-    "4": 2,
-    "5": 0,
-    "7": 0,
-    "Sun": 1,
-    "Other": 0,
-    "Total": 26
-   },
-   "dismissals": {
-    "B": 0,
-    "C": 1,
-    "RO": 0,
-    "S": 0,
-    "L": 0,
-    "M": 0,
-    "Other": 0,
-    "Total": 1
-   },
-   "runsScored": 26,
-   "outs": 1,
-   "netRuns": 23,
-   "runsAgainst": 0,
-   "wickets": 0,
-   "ngv": 23,
-   "avgNgv": 23
-  },
-  {
-   "rank": 181,
+   "rank": 182,
    "playerId": 566060,
    "name": "Anthony Sidoti",
    "team": "BOWLIN ASHHH",
@@ -4369,7 +4369,7 @@
    "avgNgv": 18.67
   },
   {
-   "rank": 432,
+   "rank": 428,
    "playerId": 566718,
    "name": "Liam Roche",
    "team": "BOWLIN ASHHH",
@@ -4405,7 +4405,7 @@
    "avgNgv": 10.57
   },
   {
-   "rank": 448,
+   "rank": 444,
    "playerId": 566717,
    "name": "James Roche",
    "team": "BOWLIN ASHHH",
@@ -4441,7 +4441,7 @@
    "avgNgv": 10
   },
   {
-   "rank": 710,
+   "rank": 707,
    "playerId": 605879,
    "name": "Rail",
    "team": "BOWLIN ASHHH",
@@ -4477,7 +4477,7 @@
    "avgNgv": 6
   },
   {
-   "rank": 874,
+   "rank": 873,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
@@ -4513,7 +4513,7 @@
    "avgNgv": 3.29
   },
   {
-   "rank": 922,
+   "rank": 921,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4549,7 +4549,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 923,
+   "rank": 922,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4585,7 +4585,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 1151,
+   "rank": 1147,
    "playerId": 566719,
    "name": "Alex Desaram",
    "team": "BOWLIN ASHHH",
@@ -4621,7 +4621,7 @@
    "avgNgv": 0
   },
   {
-   "rank": 1437,
+   "rank": 1435,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
@@ -4657,7 +4657,7 @@
    "avgNgv": -3.5
   },
   {
-   "rank": 1493,
+   "rank": 1490,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4693,7 +4693,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1651,
+   "rank": 1646,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -4729,7 +4729,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 2085,
+   "rank": 2079,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -4765,7 +4765,7 @@
    "avgNgv": -14.71
   },
   {
-   "rank": 2385,
+   "rank": 2378,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4801,7 +4801,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2405,
+   "rank": 2398,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4837,7 +4837,7 @@
    "avgNgv": -38
   },
   {
-   "rank": 2406,
+   "rank": 2399,
    "playerId": 605987,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4873,7 +4873,7 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2430,
+ "gradeCount": 2423,
  "gradeInfo": "Showing grade data from 14/06/2026 to 11/12/2026.",
  "games": [
   {
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-11T09:50:57+00:00"
+ "updatedAt": "2026-12-11T11:18:00+00:00"
 }
