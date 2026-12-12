@@ -730,7 +730,7 @@
    "avgNgv": -38
   }
  ],
- "teamInfo": "Showing team data from 15/06/2026 to 12/12/2026.",
+ "teamInfo": "Showing team data from 16/06/2026 to 13/12/2026.",
  "gradeTop": [
   {
    "rank": 1,
@@ -4874,7 +4874,7 @@
   }
  ],
  "gradeCount": 2420,
- "gradeInfo": "Showing grade data from 15/06/2026 to 12/12/2026.",
+ "gradeInfo": "Showing grade data from 16/06/2026 to 13/12/2026.",
  "games": [
   {
    "key": "2026-12-09_0823_glenferrie-meats",
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-12T06:30:23+00:00"
+ "updatedAt": "2026-12-12T14:04:09+00:00"
 }
