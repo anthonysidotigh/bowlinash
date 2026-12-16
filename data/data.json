@@ -4621,7 +4621,7 @@
    "avgNgv": 0
   },
   {
-   "rank": 1394,
+   "rank": 1395,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
@@ -4657,7 +4657,7 @@
    "avgNgv": -3.5
   },
   {
-   "rank": 1446,
+   "rank": 1447,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4693,7 +4693,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1598,
+   "rank": 1596,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-16T08:29:13+00:00"
+ "updatedAt": "2026-12-16T08:48:53+00:00"
 }
