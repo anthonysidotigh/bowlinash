@@ -73,16 +73,16 @@
    "pos": 5,
    "team": "Glenferrie Meats",
    "teamId": 13886,
-   "p": 6,
+   "p": 7,
    "w": 1,
-   "l": 5,
+   "l": 6,
    "d": 0,
    "b": 0,
    "ff": 0,
    "fa": 0,
-   "for": 448,
-   "against": 721,
-   "pct": 62.14,
+   "for": 494,
+   "against": 872,
+   "pct": 56.65,
    "bonus": 5,
    "pts": 9
   },
@@ -4477,7 +4477,7 @@
    "avgNgv": 6
   },
   {
-   "rank": 860,
+   "rank": 861,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
@@ -4513,7 +4513,7 @@
    "avgNgv": 3.29
   },
   {
-   "rank": 902,
+   "rank": 903,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4549,7 +4549,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 903,
+   "rank": 904,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4621,7 +4621,7 @@
    "avgNgv": 0
   },
   {
-   "rank": 1404,
+   "rank": 1405,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
@@ -4693,7 +4693,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1604,
+   "rank": 1606,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -4729,7 +4729,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 2035,
+   "rank": 2037,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -4765,7 +4765,7 @@
    "avgNgv": -14.71
   },
   {
-   "rank": 2330,
+   "rank": 2333,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4801,7 +4801,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2351,
+   "rank": 2354,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4837,7 +4837,7 @@
    "avgNgv": -38
   },
   {
-   "rank": 2352,
+   "rank": 2355,
    "playerId": 605987,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4873,7 +4873,7 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2375,
+ "gradeCount": 2378,
  "gradeInfo": "Showing grade data from 19/06/2026 to 16/12/2026.",
  "games": [
   {
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-16T10:14:00+00:00"
+ "updatedAt": "2026-12-16T11:19:26+00:00"
 }
