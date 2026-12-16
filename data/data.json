@@ -2066,42 +2066,6 @@
   },
   {
    "rank": 38,
-   "playerId": 589144,
-   "name": "Jake",
-   "team": "LAKERS 5/6",
-   "games": 1,
-   "scoring": {
-    "0": 1,
-    "1": 7,
-    "2": 4,
-    "3": 0,
-    "4": 3,
-    "5": 1,
-    "7": 0,
-    "Sun": 6,
-    "Other": 5,
-    "Total": 49
-   },
-   "dismissals": {
-    "B": 0,
-    "C": 0,
-    "RO": 4,
-    "S": 0,
-    "L": 0,
-    "M": 0,
-    "Other": 0,
-    "Total": 4
-   },
-   "runsScored": 49,
-   "outs": 4,
-   "netRuns": 37,
-   "runsAgainst": 4,
-   "wickets": 4,
-   "ngv": 33,
-   "avgNgv": 33
-  },
-  {
-   "rank": 39,
    "playerId": 594992,
    "name": "Aarav",
    "team": "SINGLES",
@@ -2137,7 +2101,7 @@
    "avgNgv": 33
   },
   {
-   "rank": 40,
+   "rank": 39,
    "playerId": 597408,
    "name": "Joseph",
    "team": "DALES",
@@ -2173,7 +2137,7 @@
    "avgNgv": 32
   },
   {
-   "rank": 41,
+   "rank": 40,
    "playerId": 598086,
    "name": "Rob",
    "team": "CRICKET SINGLES",
@@ -2209,7 +2173,7 @@
    "avgNgv": 32
   },
   {
-   "rank": 42,
+   "rank": 41,
    "playerId": 602874,
    "name": "Noman",
    "team": "MONEY QUEST",
@@ -2245,7 +2209,7 @@
    "avgNgv": 32
   },
   {
-   "rank": 43,
+   "rank": 42,
    "playerId": 578528,
    "name": "Benjamin Joseph",
    "team": "NO CASH HERE",
@@ -2281,7 +2245,7 @@
    "avgNgv": 31
   },
   {
-   "rank": 44,
+   "rank": 43,
    "playerId": 605993,
    "name": "Saif",
    "team": "MONEYQUEST",
@@ -2317,7 +2281,7 @@
    "avgNgv": 31
   },
   {
-   "rank": 45,
+   "rank": 44,
    "playerId": 606114,
    "name": "Satish",
    "team": "CHUTIYAS UNITED",
@@ -2353,7 +2317,7 @@
    "avgNgv": 31
   },
   {
-   "rank": 46,
+   "rank": 45,
    "playerId": 593551,
    "name": "Gihan J",
    "team": "WHITE NOISE BROWN BOYS",
@@ -2389,7 +2353,7 @@
    "avgNgv": 30
   },
   {
-   "rank": 47,
+   "rank": 46,
    "playerId": 597399,
    "name": "Neeraj",
    "team": "NH4",
@@ -2425,7 +2389,7 @@
    "avgNgv": 30
   },
   {
-   "rank": 48,
+   "rank": 47,
    "playerId": 599730,
    "name": "Liac",
    "team": "SIX HITTERS",
@@ -2461,7 +2425,7 @@
    "avgNgv": 30
   },
   {
-   "rank": 49,
+   "rank": 48,
    "playerId": 601209,
    "name": "Abhishek Gupta",
    "team": "NIGHTMARES",
@@ -2497,7 +2461,7 @@
    "avgNgv": 30
   },
   {
-   "rank": 50,
+   "rank": 49,
    "playerId": 601262,
    "name": "Jacob",
    "team": "KOOKABURRAS",
@@ -2533,7 +2497,7 @@
    "avgNgv": 30
   },
   {
-   "rank": 51,
+   "rank": 50,
    "playerId": 604860,
    "name": "George",
    "team": "GOAT CC",
@@ -2569,43 +2533,7 @@
    "avgNgv": 30
   },
   {
-   "rank": 52,
-   "playerId": 589143,
-   "name": "Zac",
-   "team": "LAKERS 5/6",
-   "games": 1,
-   "scoring": {
-    "0": 0,
-    "1": 4,
-    "2": 3,
-    "3": 1,
-    "4": 1,
-    "5": 1,
-    "7": 0,
-    "Sun": 2,
-    "Other": 4,
-    "Total": 30
-   },
-   "dismissals": {
-    "B": 0,
-    "C": 0,
-    "RO": 1,
-    "S": 0,
-    "L": 0,
-    "M": 0,
-    "Other": 0,
-    "Total": 1
-   },
-   "runsScored": 30,
-   "outs": 1,
-   "netRuns": 27,
-   "runsAgainst": -2,
-   "wickets": 2,
-   "ngv": 29,
-   "avgNgv": 29
-  },
-  {
-   "rank": 53,
+   "rank": 51,
    "playerId": 590081,
    "name": "Smit",
    "team": "SINGLE PLAYERS 2026",
@@ -2641,7 +2569,7 @@
    "avgNgv": 29
   },
   {
-   "rank": 54,
+   "rank": 52,
    "playerId": 593941,
    "name": "Nadeesha",
    "team": "NET NINJAS",
@@ -2677,7 +2605,7 @@
    "avgNgv": 29
   },
   {
-   "rank": 55,
+   "rank": 53,
    "playerId": 601387,
    "name": "Rohan",
    "team": "RIB TICKLERS",
@@ -2713,7 +2641,7 @@
    "avgNgv": 29
   },
   {
-   "rank": 56,
+   "rank": 54,
    "playerId": 604246,
    "name": "Jaimin P",
    "team": "CRICKET SINGLES",
@@ -2749,7 +2677,7 @@
    "avgNgv": 29
   },
   {
-   "rank": 57,
+   "rank": 55,
    "playerId": 604361,
    "name": "Loken",
    "team": "SAKHT LONDE",
@@ -2785,7 +2713,7 @@
    "avgNgv": 29
   },
   {
-   "rank": 58,
+   "rank": 56,
    "playerId": 605050,
    "name": "Ansh Lalani",
    "team": "MEDUSA BOYS",
@@ -2821,7 +2749,7 @@
    "avgNgv": 29
   },
   {
-   "rank": 59,
+   "rank": 57,
    "playerId": 605223,
    "name": "Ankit",
    "team": "C.C. STRIKERS",
@@ -2857,7 +2785,7 @@
    "avgNgv": 29
   },
   {
-   "rank": 60,
+   "rank": 58,
    "playerId": 606296,
    "name": "Aarav",
    "team": "GOAT CC",
@@ -2893,7 +2821,7 @@
    "avgNgv": 29
   },
   {
-   "rank": 61,
+   "rank": 59,
    "playerId": 592675,
    "name": "Jaimin",
    "team": "SNAIL MAIL",
@@ -2929,7 +2857,7 @@
    "avgNgv": 28
   },
   {
-   "rank": 62,
+   "rank": 60,
    "playerId": 597407,
    "name": "Sam",
    "team": "DALES",
@@ -2965,7 +2893,7 @@
    "avgNgv": 28
   },
   {
-   "rank": 63,
+   "rank": 61,
    "playerId": 604940,
    "name": "Hayden Smith",
    "team": "GLENFERRIE MEATS",
@@ -3001,7 +2929,7 @@
    "avgNgv": 28
   },
   {
-   "rank": 64,
+   "rank": 62,
    "playerId": 320371,
    "name": "Gareth Cox",
    "team": "MASTER BATTERS",
@@ -3037,7 +2965,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 65,
+   "rank": 63,
    "playerId": 565063,
    "name": "Aditya Sharma",
    "team": "BALL BUSTERS",
@@ -3073,7 +3001,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 66,
+   "rank": 64,
    "playerId": 591579,
    "name": "Abhi",
    "team": "SINGLE PLAYERS 2026",
@@ -3109,7 +3037,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 67,
+   "rank": 65,
    "playerId": 593048,
    "name": "Ansh",
    "team": "HOME BUY HELPER",
@@ -3145,7 +3073,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 68,
+   "rank": 66,
    "playerId": 593938,
    "name": "Ninad G",
    "team": "VISION CONSULTANTS",
@@ -3181,7 +3109,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 69,
+   "rank": 67,
    "playerId": 603379,
    "name": "Ross",
    "team": "SECONDARY EXTRA TEAM",
@@ -3217,7 +3145,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 70,
+   "rank": 68,
    "playerId": 604266,
    "name": "Ozzy",
    "team": "PRONG KINGS",
@@ -3253,7 +3181,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 71,
+   "rank": 69,
    "playerId": 604503,
    "name": "Paul",
    "team": "CRICKET SINGLES",
@@ -3289,7 +3217,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 72,
+   "rank": 70,
    "playerId": 605487,
    "name": "Arnav",
    "team": "WHY DID YOU REDEEM IT",
@@ -3325,22 +3253,22 @@
    "avgNgv": 27
   },
   {
-   "rank": 73,
+   "rank": 71,
    "playerId": 576901,
    "name": "Ryan Seefeld",
    "team": "ASHWOOD CRICKET CLUB",
-   "games": 8,
+   "games": 7,
    "scoring": {
-    "0": 3,
-    "1": 14,
-    "2": 16,
-    "3": 11,
+    "0": 2,
+    "1": 12,
+    "2": 14,
+    "3": 10,
     "4": 6,
     "5": 3,
-    "7": 10,
-    "Sun": 24,
+    "7": 9,
+    "Sun": 17,
     "Other": 15,
-    "Total": 276
+    "Total": 246
    },
    "dismissals": {
     "B": 0,
@@ -3352,16 +3280,16 @@
     "Other": 0,
     "Total": 3
    },
-   "runsScored": 276,
+   "runsScored": 246,
    "outs": 3,
-   "netRuns": 264,
-   "runsAgainst": 55,
-   "wickets": 17,
-   "ngv": 209,
-   "avgNgv": 26.12
+   "netRuns": 234,
+   "runsAgainst": 49,
+   "wickets": 16,
+   "ngv": 185,
+   "avgNgv": 26.43
   },
   {
-   "rank": 74,
+   "rank": 72,
    "playerId": 599318,
    "name": "Maulik",
    "team": "MAIL EXPRESS",
@@ -3397,7 +3325,7 @@
    "avgNgv": 26
   },
   {
-   "rank": 75,
+   "rank": 73,
    "playerId": 605468,
    "name": "Shaaz",
    "team": "HOME BUY HELPER",
@@ -3433,7 +3361,7 @@
    "avgNgv": 26
   },
   {
-   "rank": 76,
+   "rank": 74,
    "playerId": 100647,
    "name": "Asif Taj",
    "team": "VISION CONSULTANTS",
@@ -3469,7 +3397,7 @@
    "avgNgv": 25
   },
   {
-   "rank": 77,
+   "rank": 75,
    "playerId": 592659,
    "name": "Shamil 07/09/1994",
    "team": "L.B.W.",
@@ -3505,7 +3433,7 @@
    "avgNgv": 25
   },
   {
-   "rank": 78,
+   "rank": 76,
    "playerId": 593240,
    "name": "Harnish",
    "team": "LADS",
@@ -3541,7 +3469,7 @@
    "avgNgv": 25
   },
   {
-   "rank": 79,
+   "rank": 77,
    "playerId": 599303,
    "name": "Loken",
    "team": "C.C. STRIKERS",
@@ -3577,7 +3505,7 @@
    "avgNgv": 25
   },
   {
-   "rank": 80,
+   "rank": 78,
    "playerId": 602884,
    "name": "John",
    "team": "SINGLES",
@@ -3613,7 +3541,7 @@
    "avgNgv": 25
   },
   {
-   "rank": 81,
+   "rank": 79,
    "playerId": 603338,
    "name": "Linc",
    "team": "SIX HITTERS",
@@ -3649,7 +3577,7 @@
    "avgNgv": 25
   },
   {
-   "rank": 82,
+   "rank": 80,
    "playerId": 604355,
    "name": "Rocky",
    "team": "NEW TEAM SUN DIV",
@@ -3685,7 +3613,7 @@
    "avgNgv": 25
   },
   {
-   "rank": 83,
+   "rank": 81,
    "playerId": 605090,
    "name": "Zane",
    "team": "SNAIL MAIL",
@@ -3721,7 +3649,7 @@
    "avgNgv": 25
   },
   {
-   "rank": 84,
+   "rank": 82,
    "playerId": 605580,
    "name": "Tom",
    "team": "NIGHTMARES",
@@ -3757,7 +3685,7 @@
    "avgNgv": 25
   },
   {
-   "rank": 85,
+   "rank": 83,
    "playerId": 605904,
    "name": "Arav",
    "team": "GOAT CC",
@@ -3793,7 +3721,7 @@
    "avgNgv": 25
   },
   {
-   "rank": 86,
+   "rank": 84,
    "playerId": 457869,
    "name": "Rocky Singh",
    "team": "ROCKET RANDOMS",
@@ -3829,7 +3757,7 @@
    "avgNgv": 24.5
   },
   {
-   "rank": 87,
+   "rank": 85,
    "playerId": 514726,
    "name": "Dhiral Merchant",
    "team": "PACKAGE",
@@ -3865,7 +3793,7 @@
    "avgNgv": 24.36
   },
   {
-   "rank": 88,
+   "rank": 86,
    "playerId": 86819,
    "name": "Shreyansh Shah",
    "team": "REGULATORS",
@@ -3901,7 +3829,7 @@
    "avgNgv": 24.3
   },
   {
-   "rank": 89,
+   "rank": 87,
    "playerId": 583061,
    "name": "Grant Watson",
    "team": "MANNINGHAM",
@@ -3937,7 +3865,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 90,
+   "rank": 88,
    "playerId": 592260,
    "name": "Prashant Takkar",
    "team": "FIVE AND A HALF MEN",
@@ -3973,7 +3901,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 91,
+   "rank": 89,
    "playerId": 595405,
    "name": "Salman",
    "team": "VISION BUILDERS",
@@ -4009,7 +3937,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 92,
+   "rank": 90,
    "playerId": 596759,
    "name": "Abhinav Raya",
    "team": "CRICKET SINGLES",
@@ -4045,7 +3973,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 93,
+   "rank": 91,
    "playerId": 602875,
    "name": "Salman",
    "team": "MONEY QUEST",
@@ -4081,7 +4009,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 94,
+   "rank": 92,
    "playerId": 604129,
    "name": "Nitin",
    "team": "ADIPOLI",
@@ -4117,7 +4045,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 95,
+   "rank": 93,
    "playerId": 604858,
    "name": "Ocsar",
    "team": "GOAT CC",
@@ -4153,7 +4081,7 @@
    "avgNgv": 24
   },
   {
-   "rank": 96,
+   "rank": 94,
    "playerId": 527123,
    "name": "Paul Chin",
    "team": "DREAMERS",
@@ -4189,7 +4117,7 @@
    "avgNgv": 23.93
   },
   {
-   "rank": 97,
+   "rank": 95,
    "playerId": 318948,
    "name": "Griffin Box",
    "team": "DALES",
@@ -4225,7 +4153,7 @@
    "avgNgv": 23.78
   },
   {
-   "rank": 98,
+   "rank": 96,
    "playerId": 605059,
    "name": "George Pikeos",
    "team": "GOAT CC",
@@ -4261,7 +4189,7 @@
    "avgNgv": 23.5
   },
   {
-   "rank": 99,
+   "rank": 97,
    "playerId": 566068,
    "name": "Adnan Karim",
    "team": "MONEY QUEST",
@@ -4297,7 +4225,7 @@
    "avgNgv": 23
   },
   {
-   "rank": 100,
+   "rank": 98,
    "playerId": 589889,
    "name": "Hamish",
    "team": "NUNAWADING A",
@@ -4333,7 +4261,79 @@
    "avgNgv": 23
   },
   {
-   "rank": 182,
+   "rank": 99,
+   "playerId": 591410,
+   "name": "Ritam",
+   "team": "HIT SQUAD",
+   "games": 1,
+   "scoring": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 5,
+    "4": 2,
+    "5": 0,
+    "7": 0,
+    "Sun": 1,
+    "Other": 0,
+    "Total": 26
+   },
+   "dismissals": {
+    "B": 0,
+    "C": 1,
+    "RO": 0,
+    "S": 0,
+    "L": 0,
+    "M": 0,
+    "Other": 0,
+    "Total": 1
+   },
+   "runsScored": 26,
+   "outs": 1,
+   "netRuns": 23,
+   "runsAgainst": 0,
+   "wickets": 0,
+   "ngv": 23,
+   "avgNgv": 23
+  },
+  {
+   "rank": 100,
+   "playerId": 592461,
+   "name": "Sandeep",
+   "team": "CRICKET SINGLES",
+   "games": 1,
+   "scoring": {
+    "0": 1,
+    "1": 1,
+    "2": 3,
+    "3": 1,
+    "4": 0,
+    "5": 0,
+    "7": 0,
+    "Sun": 6,
+    "Other": 3,
+    "Total": 27
+   },
+   "dismissals": {
+    "B": 1,
+    "C": 1,
+    "RO": 0,
+    "S": 0,
+    "L": 0,
+    "M": 0,
+    "Other": 0,
+    "Total": 2
+   },
+   "runsScored": 27,
+   "outs": 2,
+   "netRuns": 21,
+   "runsAgainst": -2,
+   "wickets": 5,
+   "ngv": 23,
+   "avgNgv": 23
+  },
+  {
+   "rank": 179,
    "playerId": 566060,
    "name": "Anthony Sidoti",
    "team": "BOWLIN ASHHH",
@@ -4405,7 +4405,7 @@
    "avgNgv": 10.57
   },
   {
-   "rank": 441,
+   "rank": 439,
    "playerId": 566717,
    "name": "James Roche",
    "team": "BOWLIN ASHHH",
@@ -4441,7 +4441,7 @@
    "avgNgv": 10
   },
   {
-   "rank": 688,
+   "rank": 684,
    "playerId": 605879,
    "name": "Rail",
    "team": "BOWLIN ASHHH",
@@ -4477,7 +4477,7 @@
    "avgNgv": 6
   },
   {
-   "rank": 857,
+   "rank": 854,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
@@ -4513,7 +4513,7 @@
    "avgNgv": 3.29
   },
   {
-   "rank": 899,
+   "rank": 897,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4549,7 +4549,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 900,
+   "rank": 898,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4585,7 +4585,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 1120,
+   "rank": 1116,
    "playerId": 566719,
    "name": "Alex Desaram",
    "team": "BOWLIN ASHHH",
@@ -4621,7 +4621,7 @@
    "avgNgv": 0
   },
   {
-   "rank": 1400,
+   "rank": 1394,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
@@ -4657,7 +4657,7 @@
    "avgNgv": -3.5
   },
   {
-   "rank": 1453,
+   "rank": 1446,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4693,7 +4693,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1601,
+   "rank": 1598,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -4729,7 +4729,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 2030,
+   "rank": 2023,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -4765,7 +4765,7 @@
    "avgNgv": -14.71
   },
   {
-   "rank": 2322,
+   "rank": 2315,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4801,7 +4801,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2343,
+   "rank": 2336,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4837,7 +4837,7 @@
    "avgNgv": -38
   },
   {
-   "rank": 2344,
+   "rank": 2337,
    "playerId": 605987,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4873,7 +4873,7 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2367,
+ "gradeCount": 2360,
  "gradeInfo": "Showing grade data from 19/06/2026 to 16/12/2026.",
  "games": [
   {
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-15T14:39:56+00:00"
+ "updatedAt": "2026-12-16T07:33:35+00:00"
 }
