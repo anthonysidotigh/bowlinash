@@ -106,14 +106,6 @@
  ],
  "fixture": [
   {
-   "round": 7,
-   "opponent": "Air Mail",
-   "day": "Thursday",
-   "date": "17 Dec 26",
-   "time": "9:15pm",
-   "court": "Court3"
-  },
-  {
    "round": 8,
    "opponent": "Sandpaper Supremacy",
    "day": "Sunday",
@@ -738,7 +730,7 @@
    "avgNgv": -38
   }
  ],
- "teamInfo": "Showing team data from 20/06/2026 to 17/12/2026.",
+ "teamInfo": "Showing team data from 21/06/2026 to 18/12/2026.",
  "gradeTop": [
   {
    "rank": 1,
@@ -4882,7 +4874,7 @@
   }
  ],
  "gradeCount": 2392,
- "gradeInfo": "Showing grade data from 20/06/2026 to 17/12/2026.",
+ "gradeInfo": "Showing grade data from 21/06/2026 to 18/12/2026.",
  "games": [
   {
    "key": "2026-12-17_0915_air-mail",
@@ -5141,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-17T11:30:04+00:00"
+ "updatedAt": "2026-12-17T13:46:09+00:00"
 }
