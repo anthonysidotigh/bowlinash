@@ -4405,7 +4405,7 @@
    "avgNgv": 9.5
   },
   {
-   "rank": 694,
+   "rank": 695,
    "playerId": 605879,
    "name": "Rail",
    "team": "BOWLIN ASHHH",
@@ -4441,7 +4441,7 @@
    "avgNgv": 6
   },
   {
-   "rank": 799,
+   "rank": 797,
    "playerId": 566719,
    "name": "Alex Desaram",
    "team": "BOWLIN ASHHH",
@@ -4477,7 +4477,7 @@
    "avgNgv": 4.11
   },
   {
-   "rank": 906,
+   "rank": 905,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4513,7 +4513,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 907,
+   "rank": 906,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4549,7 +4549,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 1013,
+   "rank": 1012,
    "playerId": 566717,
    "name": "James Roche",
    "team": "BOWLIN ASHHH",
@@ -4585,7 +4585,7 @@
    "avgNgv": 1.67
   },
   {
-   "rank": 1107,
+   "rank": 1106,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
@@ -4621,7 +4621,7 @@
    "avgNgv": 0.5
   },
   {
-   "rank": 1455,
+   "rank": 1456,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4729,7 +4729,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 1995,
+   "rank": 1991,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -4765,7 +4765,7 @@
    "avgNgv": -13.88
   },
   {
-   "rank": 2328,
+   "rank": 2322,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4801,7 +4801,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2349,
+   "rank": 2343,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4837,7 +4837,7 @@
    "avgNgv": -38
   },
   {
-   "rank": 2350,
+   "rank": 2344,
    "playerId": 605987,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4873,7 +4873,7 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2374,
+ "gradeCount": 2368,
  "gradeInfo": "Showing grade data from 21/06/2026 to 18/12/2026.",
  "games": [
   {
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-18T09:10:31+00:00"
+ "updatedAt": "2026-12-18T09:53:47+00:00"
 }
