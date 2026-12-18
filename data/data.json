@@ -3,6 +3,23 @@
  "ladder": [
   {
    "pos": 1,
+   "team": "Bloody Mupps",
+   "teamId": 474,
+   "p": 7,
+   "w": 5,
+   "l": 2,
+   "d": 0,
+   "b": 0,
+   "ff": 0,
+   "fa": 0,
+   "for": 752,
+   "against": 635,
+   "pct": 118.43,
+   "bonus": 10,
+   "pts": 30
+  },
+  {
+   "pos": 2,
    "team": "Powerhouse",
    "teamId": 13530,
    "p": 6,
@@ -15,23 +32,6 @@
    "for": 691,
    "against": 534,
    "pct": 129.4,
-   "bonus": 10,
-   "pts": 26
-  },
-  {
-   "pos": 2,
-   "team": "Bloody Mupps",
-   "teamId": 474,
-   "p": 7,
-   "w": 4,
-   "l": 3,
-   "d": 0,
-   "b": 0,
-   "ff": 0,
-   "fa": 0,
-   "for": 743,
-   "against": 644,
-   "pct": 115.37,
    "bonus": 10,
    "pts": 26
   },
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-18T13:19:55+00:00"
+ "updatedAt": "2026-12-18T16:35:09+00:00"
 }
