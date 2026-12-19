@@ -730,7 +730,7 @@
    "avgNgv": -38
   }
  ],
- "teamInfo": "Showing team data from 22/06/2026 to 19/12/2026.",
+ "teamInfo": "Showing team data from 23/06/2026 to 20/12/2026.",
  "gradeTop": [
   {
    "rank": 1,
@@ -4874,7 +4874,7 @@
   }
  ],
  "gradeCount": 2342,
- "gradeInfo": "Showing grade data from 22/06/2026 to 19/12/2026.",
+ "gradeInfo": "Showing grade data from 23/06/2026 to 20/12/2026.",
  "games": [
   {
    "key": "2026-12-17_0915_air-mail",
@@ -5133,5 +5133,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-19T06:55:06+00:00"
+ "updatedAt": "2026-12-19T13:29:13+00:00"
 }
