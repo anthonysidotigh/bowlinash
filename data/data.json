@@ -106,14 +106,6 @@
  ],
  "fixture": [
   {
-   "round": 8,
-   "opponent": "Sandpaper Supremacy",
-   "day": "Sunday",
-   "date": "20 Dec 26",
-   "time": "5:45pm",
-   "court": "Court1"
-  },
-  {
    "round": 9,
    "opponent": "Bloody Mupps",
    "day": "Tuesday",
@@ -810,7 +802,7 @@
    "avgNgv": -38
   }
  ],
- "teamInfo": "Showing team data from 23/06/2026 to 20/12/2026.",
+ "teamInfo": "Showing team data from 24/06/2026 to 21/12/2026.",
  "gradeTop": [
   {
    "rank": 1,
@@ -5026,7 +5018,7 @@
   }
  ],
  "gradeCount": 2352,
- "gradeInfo": "Showing grade data from 23/06/2026 to 20/12/2026.",
+ "gradeInfo": "Showing grade data from 24/06/2026 to 21/12/2026.",
  "games": [
   {
    "key": "2026-12-20_0547_sandpaper-supremacy",
@@ -5285,5 +5277,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-20T10:51:00+00:00"
+ "updatedAt": "2026-12-20T15:55:38+00:00"
 }
