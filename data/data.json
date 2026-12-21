@@ -802,7 +802,7 @@
    "avgNgv": -38
   }
  ],
- "teamInfo": "Showing team data from 24/06/2026 to 21/12/2026.",
+ "teamInfo": "Showing team data from 25/06/2026 to 22/12/2026.",
  "gradeTop": [
   {
    "rank": 1,
@@ -3110,42 +3110,6 @@
   },
   {
    "rank": 65,
-   "playerId": 565063,
-   "name": "Aditya Sharma",
-   "team": "BALL BUSTERS",
-   "games": 2,
-   "scoring": {
-    "0": 4,
-    "1": 6,
-    "2": 5,
-    "3": 4,
-    "4": 0,
-    "5": 1,
-    "7": 3,
-    "Sun": 7,
-    "Other": 0,
-    "Total": 68
-   },
-   "dismissals": {
-    "B": 0,
-    "C": 0,
-    "RO": 1,
-    "S": 0,
-    "L": 0,
-    "M": 0,
-    "Other": 0,
-    "Total": 1
-   },
-   "runsScored": 68,
-   "outs": 1,
-   "netRuns": 62,
-   "runsAgainst": 8,
-   "wickets": 5,
-   "ngv": 54,
-   "avgNgv": 27
-  },
-  {
-   "rank": 66,
    "playerId": 591579,
    "name": "Abhi",
    "team": "SINGLE PLAYERS 2026",
@@ -3181,7 +3145,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 67,
+   "rank": 66,
    "playerId": 593048,
    "name": "Ansh",
    "team": "HOME BUY HELPER",
@@ -3217,7 +3181,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 68,
+   "rank": 67,
    "playerId": 593938,
    "name": "Ninad G",
    "team": "VISION CONSULTANTS",
@@ -3253,7 +3217,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 69,
+   "rank": 68,
    "playerId": 603379,
    "name": "Ross",
    "team": "SECONDARY EXTRA TEAM",
@@ -3289,7 +3253,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 70,
+   "rank": 69,
    "playerId": 604266,
    "name": "Ozzy",
    "team": "PRONG KINGS",
@@ -3325,7 +3289,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 71,
+   "rank": 70,
    "playerId": 604503,
    "name": "Paul",
    "team": "CRICKET SINGLES",
@@ -3361,7 +3325,7 @@
    "avgNgv": 27
   },
   {
-   "rank": 72,
+   "rank": 71,
    "playerId": 605487,
    "name": "Arnav",
    "team": "WHY DID YOU REDEEM IT",
@@ -3395,6 +3359,42 @@
    "wickets": 1,
    "ngv": 27,
    "avgNgv": 27
+  },
+  {
+   "rank": 72,
+   "playerId": 565063,
+   "name": "Aditya Sharma",
+   "team": "BALL BUSTERS",
+   "games": 1,
+   "scoring": {
+    "0": 2,
+    "1": 4,
+    "2": 3,
+    "3": 2,
+    "4": 0,
+    "5": 0,
+    "7": 1,
+    "Sun": 2,
+    "Other": 0,
+    "Total": 27
+   },
+   "dismissals": {
+    "B": 0,
+    "C": 0,
+    "RO": 1,
+    "S": 0,
+    "L": 0,
+    "M": 0,
+    "Other": 0,
+    "Total": 1
+   },
+   "runsScored": 27,
+   "outs": 1,
+   "netRuns": 21,
+   "runsAgainst": -5,
+   "wickets": 3,
+   "ngv": 26,
+   "avgNgv": 26
   },
   {
    "rank": 73,
@@ -4405,7 +4405,7 @@
    "avgNgv": 23
   },
   {
-   "rank": 179,
+   "rank": 181,
    "playerId": 566060,
    "name": "Anthony Sidoti",
    "team": "BOWLIN ASHHH",
@@ -4441,7 +4441,7 @@
    "avgNgv": 18.67
   },
   {
-   "rank": 549,
+   "rank": 550,
    "playerId": 566718,
    "name": "Liam Roche",
    "team": "BOWLIN ASHHH",
@@ -4477,7 +4477,7 @@
    "avgNgv": 8.22
   },
   {
-   "rank": 691,
+   "rank": 693,
    "playerId": 605879,
    "name": "Rail",
    "team": "BOWLIN ASHHH",
@@ -4513,7 +4513,7 @@
    "avgNgv": 6
   },
   {
-   "rank": 768,
+   "rank": 769,
    "playerId": 566719,
    "name": "Alex Desaram",
    "team": "BOWLIN ASHHH",
@@ -4549,7 +4549,7 @@
    "avgNgv": 4.7
   },
   {
-   "rank": 855,
+   "rank": 852,
    "playerId": 566717,
    "name": "James Roche",
    "team": "BOWLIN ASHHH",
@@ -4585,7 +4585,7 @@
    "avgNgv": 3.25
   },
   {
-   "rank": 888,
+   "rank": 886,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4621,7 +4621,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 889,
+   "rank": 887,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4657,7 +4657,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 1098,
+   "rank": 1095,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
@@ -4693,7 +4693,7 @@
    "avgNgv": 0.33
   },
   {
-   "rank": 1411,
+   "rank": 1407,
    "playerId": 566721,
    "name": "Chris Le",
    "team": "BOWLIN ASHHH",
@@ -4729,7 +4729,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1434,
+   "rank": 1430,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4765,7 +4765,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1544,
+   "rank": 1542,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
@@ -4801,7 +4801,7 @@
    "avgNgv": -5.86
   },
   {
-   "rank": 1583,
+   "rank": 1578,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -4837,7 +4837,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 1816,
+   "rank": 1806,
    "playerId": 569980,
    "name": "Luke Bajan",
    "team": "BOWLIN ASHHH",
@@ -4873,7 +4873,7 @@
    "avgNgv": -10
   },
   {
-   "rank": 1967,
+   "rank": 1960,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -4909,7 +4909,7 @@
    "avgNgv": -13.88
   },
   {
-   "rank": 2292,
+   "rank": 2286,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4945,7 +4945,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2313,
+   "rank": 2307,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4981,7 +4981,7 @@
    "avgNgv": -38
   },
   {
-   "rank": 2314,
+   "rank": 2308,
    "playerId": 605987,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -5017,8 +5017,8 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2338,
- "gradeInfo": "Showing grade data from 24/06/2026 to 21/12/2026.",
+ "gradeCount": 2332,
+ "gradeInfo": "Showing grade data from 25/06/2026 to 22/12/2026.",
  "games": [
   {
    "key": "2026-12-20_0547_sandpaper-supremacy",
@@ -5277,5 +5277,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2026-12-21T07:52:50+00:00"
+ "updatedAt": "2026-12-21T17:19:00+00:00"
 }
