@@ -802,7 +802,7 @@
    "avgNgv": -38
   }
  ],
- "teamInfo": "Showing team data from 5/07/2026 to 1/01/2027.",
+ "teamInfo": "Showing team data from 6/07/2026 to 2/01/2027.",
  "gradeTop": [
   {
    "rank": 1,
@@ -4405,7 +4405,7 @@
    "avgNgv": 23
   },
   {
-   "rank": 178,
+   "rank": 177,
    "playerId": 566060,
    "name": "Anthony Sidoti",
    "team": "BOWLIN ASHHH",
@@ -4441,7 +4441,7 @@
    "avgNgv": 18.67
   },
   {
-   "rank": 530,
+   "rank": 525,
    "playerId": 566718,
    "name": "Liam Roche",
    "team": "BOWLIN ASHHH",
@@ -4477,7 +4477,7 @@
    "avgNgv": 8.22
   },
   {
-   "rank": 657,
+   "rank": 652,
    "playerId": 605879,
    "name": "Rail",
    "team": "BOWLIN ASHHH",
@@ -4513,7 +4513,7 @@
    "avgNgv": 6
   },
   {
-   "rank": 737,
+   "rank": 732,
    "playerId": 566719,
    "name": "Alex Desaram",
    "team": "BOWLIN ASHHH",
@@ -4549,7 +4549,7 @@
    "avgNgv": 4.7
   },
   {
-   "rank": 818,
+   "rank": 813,
    "playerId": 566717,
    "name": "James Roche",
    "team": "BOWLIN ASHHH",
@@ -4585,7 +4585,7 @@
    "avgNgv": 3.25
   },
   {
-   "rank": 848,
+   "rank": 843,
    "playerId": 604832,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4621,7 +4621,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 849,
+   "rank": 844,
    "playerId": 604945,
    "name": "Rair",
    "team": "BOWLIN ASHHH",
@@ -4657,7 +4657,7 @@
    "avgNgv": 3
   },
   {
-   "rank": 1051,
+   "rank": 1046,
    "playerId": 569095,
    "name": "Steven Boscacci",
    "team": "BOWLIN ASHHH",
@@ -4693,7 +4693,7 @@
    "avgNgv": 0.33
   },
   {
-   "rank": 1346,
+   "rank": 1339,
    "playerId": 566721,
    "name": "Chris Le",
    "team": "BOWLIN ASHHH",
@@ -4729,7 +4729,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1368,
+   "rank": 1360,
    "playerId": 605572,
    "name": "Anthony",
    "team": "BOWLIN ASHHH",
@@ -4765,7 +4765,7 @@
    "avgNgv": -4
   },
   {
-   "rank": 1478,
+   "rank": 1470,
    "playerId": 566720,
    "name": "John Korasidis",
    "team": "BOWLIN ASHHH",
@@ -4801,7 +4801,7 @@
    "avgNgv": -5.86
   },
   {
-   "rank": 1512,
+   "rank": 1503,
    "playerId": 605573,
    "name": "Harrison",
    "team": "BOWLIN ASHHH",
@@ -4837,7 +4837,7 @@
    "avgNgv": -6
   },
   {
-   "rank": 1735,
+   "rank": 1726,
    "playerId": 569980,
    "name": "Luke Bajan",
    "team": "BOWLIN ASHHH",
@@ -4873,7 +4873,7 @@
    "avgNgv": -10
   },
   {
-   "rank": 1887,
+   "rank": 1876,
    "playerId": 604946,
    "name": "Joshua Sykes",
    "team": "BOWLIN ASHHH",
@@ -4909,7 +4909,7 @@
    "avgNgv": -13.88
   },
   {
-   "rank": 2191,
+   "rank": 2179,
    "playerId": 605098,
    "name": "Arnav",
    "team": "BOWLIN ASHHH",
@@ -4945,7 +4945,7 @@
    "avgNgv": -34
   },
   {
-   "rank": 2212,
+   "rank": 2200,
    "playerId": 605878,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -4981,7 +4981,7 @@
    "avgNgv": -38
   },
   {
-   "rank": 2213,
+   "rank": 2201,
    "playerId": 605987,
    "name": "Josh",
    "team": "BOWLIN ASHHH",
@@ -5017,8 +5017,8 @@
    "avgNgv": -38
   }
  ],
- "gradeCount": 2238,
- "gradeInfo": "Showing grade data from 5/07/2026 to 1/01/2027.",
+ "gradeCount": 2226,
+ "gradeInfo": "Showing grade data from 6/07/2026 to 2/01/2027.",
  "games": [
   {
    "key": "2026-12-20_0547_sandpaper-supremacy",
@@ -5277,5 +5277,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2027-01-01T09:39:11+00:00"
+ "updatedAt": "2027-01-01T16:24:05+00:00"
 }
