@@ -802,7 +802,7 @@
    "avgNgv": -38
   }
  ],
- "teamInfo": "Showing team data from 6/07/2026 to 2/01/2027.",
+ "teamInfo": "Showing team data from 7/07/2026 to 3/01/2027.",
  "gradeTop": [
   {
    "rank": 1,
@@ -5018,7 +5018,7 @@
   }
  ],
  "gradeCount": 2226,
- "gradeInfo": "Showing grade data from 6/07/2026 to 2/01/2027.",
+ "gradeInfo": "Showing grade data from 7/07/2026 to 3/01/2027.",
  "games": [
   {
    "key": "2026-12-20_0547_sandpaper-supremacy",
@@ -5277,5 +5277,5 @@
   "datascore": "https://reports.datascore.com.au/IndoorCricket/TeamReports/17768"
  },
  "grade": 4112,
- "updatedAt": "2027-01-01T16:24:05+00:00"
+ "updatedAt": "2027-01-02T15:07:19+00:00"
 }
